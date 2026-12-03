@@ -23,6 +23,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "", priority: 1, changeFrequency: "monthly" as const },
     { path: "/point-of-view", priority: 0.7, changeFrequency: "monthly" as const },
     { path: "/writing", priority: 0.7, changeFrequency: "monthly" as const },
+    {
+      path: "/writing/inside-the-machine",
+      priority: 0.7,
+      changeFrequency: "yearly" as const,
+    },
     { path: "/work", priority: 0.8, changeFrequency: "monthly" as const },
     {
       path: "/work/field-notes/factory-process-map",

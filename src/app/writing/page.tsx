@@ -37,6 +37,19 @@ const SERIES: Series[] = [
     ],
   },
   {
+    name: "AI, explained for business",
+    blurb:
+      "How AI systems actually work, in plain language, and what that means for the people who approve and govern them.",
+    pieces: [
+      {
+        kind: "Handbook (PDF)",
+        title:
+          "Inside the Machine: How Neural Networks Think, and Why We Still Can’t Fully Explain Them",
+        href: "/writing/inside-the-machine",
+      },
+    ],
+  },
+  {
     name: "Decision Intelligence",
     blurb:
       "The discipline of turning information into a choice someone can stand behind.",
