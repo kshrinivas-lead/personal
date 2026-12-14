@@ -6,9 +6,9 @@ import { GROUNDED_PUBLISHED } from "@/config";
 
 export const metadata: Metadata = pageMetadata({
   path: "/work",
-  title: "Work — Shrinivas Kulkarni",
+  title: "Work: AI Readiness Framework, Toolkit and Field Notes",
   description:
-    "The Grounded diagnostic and toolkit, and field notes from understanding how industries actually run.",
+    "Grounded, an open AI investment readiness framework with a free toolkit, and field notes on how industries such as Indian auto manufacturing actually run.",
   type: "website",
 });
 

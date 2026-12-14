@@ -5,9 +5,9 @@ import { IDEAS, POV_ACCENT, POV_HEADLINE, POV_INTRO } from "@/content/point-of-v
 
 export const metadata: Metadata = pageMetadata({
   path: "/point-of-view",
-  title: "Point of view — Shrinivas Kulkarni",
+  title: "Point of View on AI in Organisations — Shrinivas Kulkarni",
   description:
-    "Four views on AI in organisations: an idea isn't finished until it's practical, reliability sits outside the model, the bottleneck is the organisation, and the second-order effects deserve an honest conversation.",
+    "Four views on AI in organisations, each with the strongest objection: ideas must be practical, reliability sits outside the model, the organisation is the bottleneck.",
   type: "website",
 });
 

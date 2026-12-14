@@ -5,9 +5,9 @@ import { CONTACT_EMAIL } from "@/config";
 
 export const metadata: Metadata = pageMetadata({
   path: "/contact",
-  title: "Contact — Shrinivas Kulkarni",
+  title: "Contact Shrinivas Kulkarni",
   description:
-    "An email address.",
+    "Email Shrinivas Kulkarni about AI governance, AI investment readiness, the Grounded framework or anything else on this site. No form, no booking widget.",
   type: "website",
 });
 

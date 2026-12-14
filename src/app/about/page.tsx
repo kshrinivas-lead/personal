@@ -7,9 +7,9 @@ import { VisionDiagram } from "@/components/VisionDiagram";
 
 export const metadata: Metadata = pageMetadata({
   path: "/about",
-  title: "About — Shrinivas Kulkarni",
+  title: "About Shrinivas Kulkarni — Enterprise AI and AI Governance",
   description:
-    "Twenty-six years in enterprise technology: engineering, architecture, enterprise AI leadership, and the governance question.",
+    "Shrinivas Kulkarni: twenty-six years in enterprise technology, Business Head for AI, visiting faculty at Symbiosis, Stanford LEAD. Working on AI governance and transformation.",
   type: "website",
 });
 

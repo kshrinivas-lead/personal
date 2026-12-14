@@ -1,6 +1,7 @@
 import { PageTitle } from "@/components/PageTitle";
 import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/metadata";
+import { JsonLd, articleJsonLd } from "@/components/JsonLd";
 import Link from "next/link";
 import { DownloadLink } from "@/components/grounded/DownloadLink";
 import {
@@ -11,10 +12,18 @@ import {
 
 export const metadata: Metadata = pageMetadata({
   path: "/structural-tension",
-  title: "Structural Tension Framework for Today's Organizations",
+  title: "Structural Tension Framework for Organizations (Robert Fritz)",
   description:
-    "Robert Fritz's ideas turned into a set of questions a leadership team can work through, adapted for how organizations and workforces operate today. With a companion workbook.",
+    "Robert Fritz's structural tension turned into questions a leadership team can work through, adapted for how organizations and workforces operate today. With a free workbook.",
   image: "/og/og-structural-tension.png",
+});
+
+const jsonLd = articleJsonLd({
+  path: "/structural-tension",
+  headline: "Structural Tension Framework for Organizations (Robert Fritz)",
+  description: "Robert Fritz's structural tension turned into questions a leadership team can work through, adapted for how organizations and workforces operate today. With a free workbook.",
+  datePublished: "2026-11-25",
+  keywords: ["Structural tension", "Robert Fritz", "Leadership", "Strategy"],
 });
 
 const WORKBOOK_HREF = "/writing/Structural-Tension-Workbook.xlsx";
@@ -359,6 +368,7 @@ function WorkbookDownload() {
 export default function StructuralTension() {
   return (
     <div className="mx-auto max-w-5xl *:max-w-3xl px-5 sm:px-8">
+      <JsonLd data={jsonLd} />
       <header className="pt-16 pb-12 sm:pt-24 sm:pb-16">
         <p className="u-eyebrow">Article · Organisation design series</p>
         <PageTitle

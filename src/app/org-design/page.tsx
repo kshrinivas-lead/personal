@@ -1,6 +1,7 @@
 import { PageTitle } from "@/components/PageTitle";
 import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/metadata";
+import { JsonLd, articleJsonLd } from "@/components/JsonLd";
 import Link from "next/link";
 import {
   FunctionTree,
@@ -11,9 +12,17 @@ import {
 
 export const metadata: Metadata = pageMetadata({
   path: "/org-design",
-  title: "Your org chart is a record of old reasons",
+  title: "Organisation Design for AI: Your Org Chart Is a Record of Old Reasons",
   description:
-    "Why enterprises need to rethink how work is arranged, and what the alternative looks like: organise around functions, give every function one accountable owner, and treat who performs the work as a detail.",
+    "Why enterprises need to rethink organisation design as AI takes on work: organise around functions, give each one an accountable owner, treat who does the work as a detail.",
+});
+
+const jsonLd = articleJsonLd({
+  path: "/org-design",
+  headline: "Organisation Design for AI: Your Org Chart Is a Record of Old Reasons",
+  description: "Why enterprises need to rethink organisation design as AI takes on work: organise around functions, give each one an accountable owner, treat who does the work as a detail.",
+  datePublished: "2026-11-07",
+  keywords: ["Organisation design", "Operating model", "AI and work"],
 });
 
 function SectionHeading({ n, title }: { n: string; title: string }) {
@@ -253,6 +262,7 @@ function Bullets({
 export default function OrgDesign() {
   return (
     <div className="mx-auto max-w-5xl *:max-w-3xl px-5 sm:px-8">
+      <JsonLd data={jsonLd} />
       <header className="pt-16 pb-12 sm:pt-24 sm:pb-16">
         <p className="u-eyebrow">Article · Organisation design series</p>
         <PageTitle title="Your org chart" accent="is a record of old reasons." />

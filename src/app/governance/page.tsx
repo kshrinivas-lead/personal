@@ -1,6 +1,7 @@
 import { PageTitle } from "@/components/PageTitle";
 import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/metadata";
+import { JsonLd, articleJsonLd } from "@/components/JsonLd";
 import Link from "next/link";
 import { DownloadLink } from "@/components/grounded/DownloadLink";
 
@@ -10,9 +11,17 @@ const BRIEF_ASSET = "authority-layer-public-brief";
 
 export const metadata: Metadata = pageMetadata({
   path: "/governance",
-  title: "Governance — The Operational Authority Layer",
+  title: "AI Agent Governance: The Operational Authority Layer",
   description:
-    "Why governing what AI systems say is not the same as governing what they do — and why the answer is a new layer of the enterprise stack, not a feature of any existing one.",
+    "How to govern AI agents that take actions, not just generate text: who authorised the action, within what limits, and why that needs a new layer of the enterprise stack.",
+});
+
+const jsonLd = articleJsonLd({
+  path: "/governance",
+  headline: "AI Agent Governance: The Operational Authority Layer",
+  description: "How to govern AI agents that take actions, not just generate text: who authorised the action, within what limits, and why that needs a new layer of the enterprise stack.",
+  datePublished: "2026-07-15",
+  keywords: ["AI agent governance", "AI governance", "Operational authority", "Enterprise AI"],
 });
 
 /* The public brief of the Operational Authority Layer white paper,
@@ -103,6 +112,7 @@ function PullQuote({ cite, children }: { cite: string; children: React.ReactNode
 export default function Governance() {
   return (
     <div className="mx-auto max-w-5xl *:max-w-3xl px-5 sm:px-8">
+      <JsonLd data={jsonLd} />
       <header className="pt-16 pb-12 sm:pt-24 sm:pb-16">
         <p className="u-eyebrow">Public brief · Governance architecture series</p>
         <PageTitle title="The Operational Authority Layer" accent="for Enterprise AI." />

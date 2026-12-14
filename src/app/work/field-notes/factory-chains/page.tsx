@@ -32,7 +32,7 @@ const DESCRIPTION =
 
 export const metadata: Metadata = pageMetadata({
   path: BASE_PATH,
-  title: `${BOOK_TITLE} — Field Notes`,
+  title: `How an Indian Auto Plant Works: ${BOOK_TITLE}`,
   description: DESCRIPTION,
   image: OG_IMAGE,
 });

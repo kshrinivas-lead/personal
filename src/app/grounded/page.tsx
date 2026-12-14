@@ -14,9 +14,9 @@ import { ToolkitTeaser } from "@/components/grounded/Toolkit";
 import { JsonLd, groundedJsonLd } from "@/components/JsonLd";
 import { BLOCKS, FAILURE_MODES } from "@/content/grounded";
 
-const TITLE = "Grounded — a framework for testing AI investment readiness";
+const TITLE = "Grounded: An Open AI Readiness Assessment Framework";
 const DESCRIPTION =
-  "Most AI investments do not fail because the technology is weak. They fail because the foundation underneath them was never tested before the capital was committed. Grounded is an open diagnostic for running that test — with the eight artifacts needed to run it, free and editable.";
+  "A free, open AI investment readiness assessment: ten blocks, thirty evidence questions and three hard gates that test whether an organisation is ready before the money is committed.";
 
 export const metadata: Metadata = pageMetadata({
   path: "/grounded",

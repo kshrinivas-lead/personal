@@ -7,9 +7,9 @@ import { CASES, SERIES_NAME, casePath } from "@/content/cases";
 
 export const metadata: Metadata = pageMetadata({
   path: "/writing",
-  title: "Writing — Shrinivas Kulkarni",
+  title: "Writing on AI Governance, Decisions and Organisations",
   description:
-    "Essays and briefs on how organisations reason, decide, and govern the consequences of both, grouped by series.",
+    "Essays and briefs on AI governance, AI agents, decision intelligence and organisation design: how organisations reason, decide and govern the consequences.",
   type: "website",
 });
 

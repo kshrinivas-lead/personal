@@ -1,13 +1,22 @@
 import { PageTitle } from "@/components/PageTitle";
 import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/metadata";
+import { JsonLd, articleJsonLd } from "@/components/JsonLd";
 import Link from "next/link";
 
 export const metadata: Metadata = pageMetadata({
   path: "/governance/autonomous-decision",
-  title: "The physics of an autonomous decision",
+  title: "The Physics of an Autonomous Decision: Governing What AI Does",
   description:
-    "Why governing what an AI system says is not the same as governing what it does — and what it actually takes to close that gap.",
+    "Why governing what an AI system says is not the same as governing what it does, and what it takes to make an AI agent's decisions authorised, bounded and auditable.",
+});
+
+const jsonLd = articleJsonLd({
+  path: "/governance/autonomous-decision",
+  headline: "The Physics of an Autonomous Decision: Governing What AI Does",
+  description: "Why governing what an AI system says is not the same as governing what it does, and what it takes to make an AI agent's decisions authorised, bounded and auditable.",
+  datePublished: "2026-07-23",
+  keywords: ["AI agent governance", "Autonomous decisions", "AI accountability"],
 });
 
 /* The article's diagrams, re-palettes of the source SVGs onto the site's
@@ -161,6 +170,7 @@ const CHECKLIST = [
 export default function AutonomousDecision() {
   return (
     <div className="mx-auto max-w-5xl *:max-w-3xl px-5 sm:px-8">
+      <JsonLd data={jsonLd} />
       <header className="pt-16 pb-12 sm:pt-24 sm:pb-16">
         <p className="u-eyebrow">Article · Governance architecture series</p>
         <PageTitle title="The physics" accent="of an autonomous decision." />

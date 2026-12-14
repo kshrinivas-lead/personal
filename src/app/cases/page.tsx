@@ -6,7 +6,7 @@ import { CASES, SERIES_BLURB, SERIES_NAME, casePath, formatDate } from "@/conten
 
 export const metadata: Metadata = pageMetadata({
   path: "/cases",
-  title: "Cases — Shrinivas Kulkarni",
+  title: "Cases: Leadership and Board Decisions — Shrinivas Kulkarni",
   description: `${SERIES_NAME}. ${SERIES_BLURB}`,
   image: "/og/og-cases.png",
   type: "website",

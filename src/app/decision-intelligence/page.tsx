@@ -1,6 +1,7 @@
 import { PageTitle } from "@/components/PageTitle";
 import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/metadata";
+import { JsonLd, articleJsonLd } from "@/components/JsonLd";
 import Link from "next/link";
 import {
   AiPosition,
@@ -11,9 +12,17 @@ import {
 
 export const metadata: Metadata = pageMetadata({
   path: "/decision-intelligence",
-  title: "Decision Intelligence — why most organisations have data, not decisions",
+  title: "Decision Intelligence: Why Organisations Have Data, Not Decisions",
   description:
-    "Every organisation can produce a dashboard. Almost none can produce the reasoning behind their last big call. Decision Intelligence is the discipline of closing that gap — and where AI actually helps.",
+    "Every organisation can produce a dashboard; almost none can show the reasoning behind its last big call. What decision intelligence is, and where AI actually helps.",
+});
+
+const jsonLd = articleJsonLd({
+  path: "/decision-intelligence",
+  headline: "Decision Intelligence: Why Organisations Have Data, Not Decisions",
+  description: "Every organisation can produce a dashboard; almost none can show the reasoning behind its last big call. What decision intelligence is, and where AI actually helps.",
+  datePublished: "2026-08-15",
+  keywords: ["Decision intelligence", "Decision-making", "Enterprise AI"],
 });
 
 function SectionHeading({ n, title }: { n: string; title: string }) {
@@ -70,6 +79,7 @@ const CHECKLIST = [
 export default function DecisionIntelligence() {
   return (
     <div className="mx-auto max-w-5xl *:max-w-3xl px-5 sm:px-8">
+      <JsonLd data={jsonLd} />
       <header className="pt-16 pb-12 sm:pt-24 sm:pb-16">
         <p className="u-eyebrow">Article · Decision Intelligence series</p>
         <PageTitle

@@ -1,0 +1,53 @@
+# Shrinivas Kulkarni
+
+> Twenty-six years in enterprise technology, spent on one question: when AI starts taking real actions inside a business, who decided it was allowed to? Business Head, AI; visiting faculty, Symbiosis; Stanford LEAD. Essays, frameworks and case studies on AI governance, AI investment readiness, decision-making and organisation design. Everything here is free to read and written in British English.
+
+Key ideas, in brief:
+- Governing what an AI system says is not the same as governing what it does. AI agents that take actions need an operational authority layer: one place that records who authorised an action, within what limits, and enforces it.
+- Most AI investments fail because the organisational foundation was never tested before the money was committed, not because the technology is weak. Grounded is an open framework for that test.
+- The bottleneck for AI in most organisations is the organisation, not the model.
+
+## Frameworks
+- [Grounded: an open AI readiness assessment framework](https://shrini.tuvisminds.com/grounded/): ten blocks, thirty evidence questions and three hard gates that test whether an organisation is ready for an AI investment. Licensed CC BY 4.0.
+- [The Grounded Practice Toolkit](https://shrini.tuvisminds.com/grounded/toolkit/): eight free, editable artifacts for running a Grounded assessment, from engagement letter to board one-pager.
+- [Structural Tension Framework for Organizations](https://shrini.tuvisminds.com/structural-tension/): Robert Fritz's structural tension turned into questions a leadership team can work through, with a workbook.
+
+## AI governance
+- [AI Agent Governance: The Operational Authority Layer](https://shrini.tuvisminds.com/governance/): why governing AI actions needs a new layer of the enterprise stack, and the properties that layer must have.
+- [The Physics of an Autonomous Decision](https://shrini.tuvisminds.com/governance/autonomous-decision/): what it takes to make an AI agent's decisions authorised, bounded and auditable.
+- [Inside the Machine](https://shrini.tuvisminds.com/writing/inside-the-machine/): a free, plain-language handbook for business leaders on how neural networks and language models work, and on mechanistic interpretability.
+
+## Essays
+- [Decision Intelligence: why most organisations have data, not decisions](https://shrini.tuvisminds.com/decision-intelligence/)
+- [Organisation design: your org chart is a record of old reasons](https://shrini.tuvisminds.com/org-design/)
+- [Point of view](https://shrini.tuvisminds.com/point-of-view/): four views on AI in organisations, each with the strongest objection to it.
+
+## Cases
+- [Cases: leadership and board decisions](https://shrini.tuvisminds.com/cases/): real decisions, written neutrally first, then argued.
+- [A CEO Owns P&L and Culture](https://shrini.tuvisminds.com/cases/flipkart-ceo-owns-pnl-and-culture/): Kalyan Krishnamurthy's exit from Flipkart and accountability for causes that seem external.
+- [The Indispensability Trap: Nvidia's 26 Days](https://shrini.tuvisminds.com/cases/nvidia-indispensability-trap/): a board, a founder's resignation and his reinstatement.
+
+## Field notes: how an Indian auto plant works
+- [The Factory as a System of Chains](https://shrini.tuvisminds.com/work/field-notes/factory-chains/): a working reference on the processes of an Indian automotive and auto-component plant and how each hands over to the next.
+- [How a factory runs, on one page](https://shrini.tuvisminds.com/work/field-notes/factory-process-map/): an interactive process map.
+- [Production Execution](https://shrini.tuvisminds.com/work/field-notes/factory-chains/production-execution/)
+- [Plan-to-Produce](https://shrini.tuvisminds.com/work/field-notes/factory-chains/plan-to-produce/)
+- [Procure-to-Pay](https://shrini.tuvisminds.com/work/field-notes/factory-chains/procure-to-pay/)
+- [Inventory and Warehouse](https://shrini.tuvisminds.com/work/field-notes/factory-chains/inventory-and-warehouse/)
+- [Order-to-Cash](https://shrini.tuvisminds.com/work/field-notes/factory-chains/order-to-cash/)
+- [Quality Management](https://shrini.tuvisminds.com/work/field-notes/factory-chains/quality-management/)
+- [Maintenance and Tooling](https://shrini.tuvisminds.com/work/field-notes/factory-chains/maintenance-and-tooling/)
+- [Engineering and Product Development](https://shrini.tuvisminds.com/work/field-notes/factory-chains/engineering-and-product-development/)
+- [Record-to-Report (Finance)](https://shrini.tuvisminds.com/work/field-notes/factory-chains/record-to-report/)
+- [HR and Payroll](https://shrini.tuvisminds.com/work/field-notes/factory-chains/hr-and-payroll/)
+- [EHS and Statutory Compliance](https://shrini.tuvisminds.com/work/field-notes/factory-chains/ehs-and-statutory-compliance/)
+- [How the Chains Connect](https://shrini.tuvisminds.com/work/field-notes/factory-chains/how-the-chains-connect/)
+- [Cross-Chain Loops](https://shrini.tuvisminds.com/work/field-notes/factory-chains/cross-chain-loops/)
+- [Variations by Plant Type](https://shrini.tuvisminds.com/work/field-notes/factory-chains/variations-by-plant-type/)
+- [Glossary and Document Index](https://shrini.tuvisminds.com/work/field-notes/factory-chains/glossary/)
+
+## About
+- [About Shrinivas Kulkarni](https://shrini.tuvisminds.com/about/)
+- [Work](https://shrini.tuvisminds.com/work/) and [Writing](https://shrini.tuvisminds.com/writing/): indexes of everything above.
+- [Contact](https://shrini.tuvisminds.com/contact/)
+- [LinkedIn](https://www.linkedin.com/in/kshrinivas2000/)

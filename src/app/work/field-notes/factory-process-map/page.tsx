@@ -8,9 +8,9 @@ const MAP_SRC = "/field-notes/factory-process-map.html";
 
 export const metadata: Metadata = pageMetadata({
   path: "/work/field-notes/factory-process-map",
-  title: "How a factory runs, on one page — Field Notes",
+  title: "Factory Process Map: How an Indian Auto Plant Runs, on One Page",
   description:
-    "An interactive map of the ten processes around a factory's shop floor, with what is specific to Indian auto plants and how each process connects to the others.",
+    "An interactive map of the ten processes around a factory's shop floor, from order-to-cash to procure-to-pay, with what is specific to Indian auto plants.",
 });
 
 export default function FactoryProcessMap() {

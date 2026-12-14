@@ -9,9 +9,9 @@ import { JourneyLoop, SuperpositionReaders } from "@/components/MachineDiagrams"
 
 const PATH = "/writing/inside-the-machine";
 const TITLE =
-  "Inside the Machine: How Neural Networks Think, and Why We Still Can't Fully Explain Them";
+  "Inside the Machine: How Neural Networks Think — A Free Guide for Leaders";
 const DESCRIPTION =
-  "A free, plain-language handbook for business leaders on how AI language models work and why even their builders cannot fully explain them. 24 pages, worked examples, no technical background needed.";
+  "A free, plain-language handbook for business leaders on how AI language models work, what mechanistic interpretability is, and why even their builders cannot fully explain them.";
 
 export const metadata: Metadata = pageMetadata({
   path: PATH,

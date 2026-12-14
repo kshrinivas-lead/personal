@@ -26,7 +26,24 @@ export const PERSON = {
   "@id": `${SITE_URL}/#person`,
   name: SITE_NAME,
   url: SITE_URL,
-  jobTitle: "Enterprise AI & Transformation",
+  jobTitle: "Business Head, AI",
+  image: `${SITE_URL}/shrinivas-kulkarni.jpg`,
+  /* sameAs is how Google and AI answer engines tie this site to the same
+     person elsewhere on the web. Add new profiles here, not on each page. */
+  sameAs: ["https://www.linkedin.com/in/kshrinivas2000/"],
+  affiliation: {
+    "@type": "EducationalOrganization",
+    name: "Symbiosis",
+    description: "Visiting faculty",
+  },
+  hasCredential: {
+    "@type": "EducationalOccupationalCredential",
+    name: "Stanford LEAD",
+    recognizedBy: {
+      "@type": "CollegeOrUniversity",
+      name: "Stanford Graduate School of Business",
+    },
+  },
   description:
     "Twenty-six years in enterprise technology, spent on one question: when AI starts taking real actions inside a business, who decided it was allowed to?",
   knowsAbout: [
@@ -34,8 +51,48 @@ export const PERSON = {
     "AI governance",
     "Digital transformation",
     "AI investment readiness",
+    "AI agent governance",
+    "Decision intelligence",
+    "Organisation design",
+    "Mechanistic interpretability",
   ],
 };
+
+/** Article data for an essay page: who wrote it, when, and what it is about.
+ *  The Person is included in the graph so the @id reference resolves on
+ *  pages that carry no other structured data. */
+export function articleJsonLd({
+  path,
+  headline,
+  description,
+  datePublished,
+  keywords,
+}: {
+  path: string;
+  headline: string;
+  description: string;
+  datePublished: string;
+  keywords: string[];
+}) {
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      PERSON,
+      {
+        "@type": "Article",
+        headline,
+        description,
+        url: `${SITE_URL}${path}/`,
+        datePublished,
+        author: { "@id": `${SITE_URL}/#person` },
+        publisher: { "@id": `${SITE_URL}/#person` },
+        keywords,
+        isAccessibleForFree: true,
+        inLanguage: "en-GB",
+      },
+    ],
+  };
+}
 
 export const personJsonLd = {
   "@context": "https://schema.org",
