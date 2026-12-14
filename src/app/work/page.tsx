@@ -68,6 +68,17 @@ export default function Work() {
               Interactive map · Indian auto plants
             </span>
           </li>
+          <li>
+            <Link
+              href="/work/field-notes/factory-chains"
+              className="u-link text-lg font-semibold"
+            >
+              The Factory as a System of Chains
+            </Link>
+            <span className="u-sans ml-3 text-xs text-ink-muted dark:text-ink-muted-dk">
+              Working reference · 15 chapters and a PDF
+            </span>
+          </li>
         </ul>
       </section>
     </div>

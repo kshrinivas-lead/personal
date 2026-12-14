@@ -1,0 +1,356 @@
+/*
+ * The Factory as a System of Chains: styles for the imported book HTML.
+ *
+ * Chapter bodies are static HTML fragments (src/content/factory-chains), not
+ * JSX, so they are styled here by element under .fc-body rather than with
+ * utility classes. Colours come from the site tokens in globals.css.
+ *
+ * Nothing here needs JavaScript: the phone contents list is a <details>, the
+ * scroll cues are background shadows, and sticky parts are position: sticky.
+ */
+
+/* ---- Utilities ---------------------------------------------------------- */
+
+.fc-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ---- Chapter body: reading ---------------------------------------------- */
+
+.fc-body {
+  font-size: 1.125rem; /* 18 px */
+  line-height: 1.6;
+  color: var(--color-ink-body);
+}
+.dark .fc-body { color: var(--color-ink-body-dk); }
+
+/* About 70 characters a line. Tables and diagrams use the full column. */
+.fc-body > p,
+.fc-body > ul,
+.fc-body > h2,
+.fc-body > h3 {
+  max-width: 36rem;
+}
+
+.fc-body > p { margin: 0 0 1rem; }
+
+.fc-body > ul {
+  margin: 0 0 1.25rem;
+  padding-left: 1.25rem;
+  list-style: disc;
+}
+.fc-body li { margin-bottom: 0.4rem; }
+.fc-body li::marker { color: var(--color-ink-muted); }
+
+.fc-body b,
+.fc-body strong {
+  font-weight: 600;
+  color: var(--color-ink);
+}
+.dark .fc-body b,
+.dark .fc-body strong { color: var(--color-ink-dk); }
+
+.fc-body h2 {
+  margin: 3rem 0 1rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--color-rule);
+  font-size: 1.5rem;
+  scroll-margin-top: 1.25rem;
+}
+.fc-body > h2:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
+.dark .fc-body h2 { border-top-color: var(--color-rule-dk); }
+
+.fc-body h3 {
+  margin: 2rem 0 0.75rem;
+  font-size: 1.1875rem;
+  scroll-margin-top: 1.25rem;
+}
+
+.fc-num {
+  font-family: var(--font-sans);
+  font-size: 0.8em;
+  font-weight: 600;
+  color: var(--color-ink-muted);
+  margin-right: 0.35em;
+  font-variant-numeric: tabular-nums;
+}
+.dark .fc-num { color: var(--color-ink-muted-dk); }
+
+/* Same treatment as .u-link: the underline is the affordance. */
+.fc-body a:not(.fc-full),
+.fc-prose a {
+  color: var(--color-ink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+  text-decoration-color: var(--color-rule-strong);
+}
+.fc-body a:not(.fc-full):hover,
+.fc-prose a:hover { text-decoration-color: var(--color-ink); }
+.dark .fc-body a:not(.fc-full),
+.dark .fc-prose a { color: var(--color-ink-dk); }
+.dark .fc-body a:not(.fc-full):hover,
+.dark .fc-prose a:hover { text-decoration-color: var(--color-ink-dk); }
+
+/* ---- Tables ------------------------------------------------------------- */
+
+.fc-table {
+  margin: 1.25rem 0 1.75rem;
+  overflow: auto;
+  border: 1px solid var(--color-rule);
+  border-radius: 4px;
+  /* Scroll cue: a shadow appears on whichever side has more table. The
+     "local" layers cover the shadows when there is nothing to scroll. */
+  background:
+    linear-gradient(to right, var(--color-paper-raised) 40%, rgb(255 255 255 / 0)) left / 2.5rem 100% no-repeat local,
+    linear-gradient(to left, var(--color-paper-raised) 40%, rgb(255 255 255 / 0)) right / 2.5rem 100% no-repeat local,
+    radial-gradient(farthest-side at 0 50%, rgb(0 0 0 / 0.2), rgb(0 0 0 / 0)) left / 0.9rem 100% no-repeat scroll,
+    radial-gradient(farthest-side at 100% 50%, rgb(0 0 0 / 0.2), rgb(0 0 0 / 0)) right / 0.9rem 100% no-repeat scroll,
+    var(--color-paper-raised);
+}
+.dark .fc-table {
+  border-color: var(--color-rule-dk);
+  background:
+    linear-gradient(to right, var(--color-paper-raised-dk) 40%, rgb(0 0 0 / 0)) left / 2.5rem 100% no-repeat local,
+    linear-gradient(to left, var(--color-paper-raised-dk) 40%, rgb(0 0 0 / 0)) right / 2.5rem 100% no-repeat local,
+    radial-gradient(farthest-side at 0 50%, rgb(0 0 0 / 0.7), rgb(0 0 0 / 0)) left / 0.9rem 100% no-repeat scroll,
+    radial-gradient(farthest-side at 100% 50%, rgb(0 0 0 / 0.7), rgb(0 0 0 / 0)) right / 0.9rem 100% no-repeat scroll,
+    var(--color-paper-raised-dk);
+}
+
+/* Long tables scroll inside their own box, so the header row can stay in
+   view: a sticky header cannot stick to the page from inside a box that
+   scrolls sideways. */
+.fc-table.fc-tall { max-height: 75vh; }
+
+.fc-table table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-family: var(--font-sans);
+  font-size: 0.9375rem; /* 15 px; never below 14 px */
+  line-height: 1.5;
+}
+
+/* Below these widths a table scrolls instead of squeezing its text. */
+.fc-cols-3 table { min-width: 36rem; }
+.fc-cols-4 table { min-width: 44rem; }
+.fc-cols-5 table { min-width: 52rem; }
+.fc-cols-6 table { min-width: 58rem; }
+
+.fc-table th,
+.fc-table td {
+  padding: 0.6rem 0.8rem;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--color-rule);
+}
+.fc-table th + th,
+.fc-table td + td,
+.fc-table td + th,
+.fc-table th + td { border-left: 1px solid var(--color-rule); }
+.fc-table tbody tr:last-child > * { border-bottom: 0; }
+
+.fc-table thead th,
+.fc-table thead td {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: #f1efe9;
+  color: var(--color-ink);
+  font-size: 0.875rem; /* 14 px */
+  font-weight: 600;
+  border-bottom-color: var(--color-rule-strong);
+}
+
+.fc-table tbody td:first-child { color: var(--color-ink); font-weight: 500; }
+
+/* Wide tables keep their first column in view while scrolling sideways. */
+.fc-cols-4 tbody td:first-child,
+.fc-cols-5 tbody td:first-child,
+.fc-cols-6 tbody td:first-child {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  background: var(--color-paper-raised);
+  box-shadow: 1px 0 0 var(--color-rule);
+}
+.fc-cols-4 thead > tr > :first-child,
+.fc-cols-5 thead > tr > :first-child,
+.fc-cols-6 thead > tr > :first-child {
+  left: 0;
+  z-index: 3;
+}
+
+.dark .fc-table th,
+.dark .fc-table td { border-color: var(--color-rule-dk); }
+.dark .fc-table thead th,
+.dark .fc-table thead td { background: #252521; color: var(--color-ink-dk); }
+.dark .fc-table tbody td:first-child { color: var(--color-ink-dk); }
+.dark .fc-cols-4 tbody td:first-child,
+.dark .fc-cols-5 tbody td:first-child,
+.dark .fc-cols-6 tbody td:first-child {
+  background: var(--color-paper-raised-dk);
+  box-shadow: 1px 0 0 var(--color-rule-dk);
+}
+
+.fc-scroll-hint {
+  display: none;
+  margin: 1.25rem 0 -0.75rem;
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  color: var(--color-ink-muted);
+}
+.dark .fc-scroll-hint { color: var(--color-ink-muted-dk); }
+@media (max-width: 39.99rem) {
+  .fc-scroll-hint { display: block; }
+}
+
+/* ---- Diagrams ----------------------------------------------------------- */
+
+.fc-figure { margin: 1.5rem 0 2rem; }
+
+/* The diagrams were drawn in fixed colours for paper, so they keep a paper
+   panel in dark mode rather than being recoloured. */
+.fc-figscroll {
+  overflow-x: auto;
+  padding: 0.75rem;
+  background: #fff;
+  border: 1px solid var(--color-rule);
+  border-radius: 4px;
+}
+.dark .fc-figscroll { border-color: var(--color-rule-dk); }
+
+.fc-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0 auto;
+}
+
+/* Up to tablet width a diagram keeps a size at which its smallest label is
+   about 12 px, and scrolls sideways. "Open full size" opens it on its own. */
+@media (max-width: 63.99rem) {
+  .fc-svg { min-width: var(--fc-minw); }
+}
+
+.fc-figure figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.25rem 1rem;
+  margin-top: 0.5rem;
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  line-height: 1.45;
+  color: var(--color-ink-muted);
+}
+.dark .fc-figure figcaption { color: var(--color-ink-muted-dk); }
+
+.fc-full {
+  color: var(--color-ink-muted);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: var(--color-rule-strong);
+  white-space: nowrap;
+}
+.fc-full:hover { color: var(--color-ink); }
+.dark .fc-full { color: var(--color-ink-muted-dk); }
+.dark .fc-full:hover { color: var(--color-ink-dk); }
+
+/* Links inside diagrams: the map's cards and the chapter mini-maps. */
+.fc-svg a { cursor: pointer; }
+.fc-svg a:focus { outline: none; }
+.fc-svg a:hover rect.card { stroke-width: 3.5; fill: #f7f2e8; }
+.fc-svg a:focus-visible rect.card,
+.fc-svg a:focus-visible circle { stroke: #9b2c2c; stroke-width: 4; }
+.fc-svg a:hover circle { stroke-width: 3; }
+
+.fc-minimap {
+  width: 100%;
+  max-width: 22rem;
+  margin-top: 0.25rem;
+}
+.fc-minimap .fc-figscroll { padding: 0.5rem; }
+/* The mini-map is small by design: 22 rem wide puts its labels near 12 px,
+   and it never needs to scroll. */
+.fc-minimap .fc-svg { min-width: 0; }
+
+/* ---- On-page contents --------------------------------------------------- */
+
+.fc-toc a {
+  display: flex;
+  gap: 0.5rem;
+  padding: 0.3rem 0;
+  color: var(--color-ink-muted);
+  text-decoration: none;
+}
+.fc-toc a:hover { color: var(--color-ink); }
+.fc-toc a .fc-num { min-width: 2.25rem; margin: 0; font-size: 0.8125rem; }
+.dark .fc-toc a { color: var(--color-ink-muted-dk); }
+.dark .fc-toc a:hover { color: var(--color-ink-dk); }
+
+.fc-toc-mobile summary {
+  cursor: pointer;
+  list-style: none;
+}
+.fc-toc-mobile summary::-webkit-details-marker { display: none; }
+.fc-toc-mobile summary::after {
+  content: "+";
+  float: right;
+  font-weight: 400;
+}
+.fc-toc-mobile[open] summary::after { content: "−"; }
+
+/* ---- Chips -------------------------------------------------------------- */
+
+.fc-chip {
+  display: inline-block;
+  padding: 0.35rem 0.75rem;
+  border: 1px solid var(--color-rule-strong);
+  border-radius: 999px;
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  color: var(--color-ink);
+  text-decoration: none;
+}
+a.fc-chip:hover { border-color: var(--color-ink); }
+.dark .fc-chip { border-color: #43433d; color: var(--color-ink-dk); }
+.dark a.fc-chip:hover { border-color: var(--color-ink-dk); }
+
+/* ---- The book's notes, as printed in boxes ------------------------------ */
+
+.fc-box {
+  max-width: 36rem;
+  padding: 0.9rem 1.1rem;
+  border-left: 3px solid var(--color-ink);
+  background: var(--color-paper-raised);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+.dark .fc-box { border-left-color: var(--color-ink-dk); background: var(--color-paper-raised-dk); }
+.fc-box b { font-weight: 600; color: var(--color-ink); }
+.dark .fc-box b { color: var(--color-ink-dk); }
+
+.fc-swatch {
+  display: inline-block;
+  width: 0.75rem;
+  height: 0.75rem;
+  margin-right: 0.4rem;
+  border-radius: 2px;
+  vertical-align: -0.05rem;
+}
+
+@media print {
+  .fc-figscroll, .fc-table { overflow: visible; max-height: none; }
+  .fc-svg { min-width: 0 !important; }
+  .fc-scroll-hint, .fc-full, .fc-toc, .fc-toc-mobile { display: none !important; }
+}

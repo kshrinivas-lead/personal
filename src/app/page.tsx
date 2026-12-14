@@ -26,19 +26,26 @@ export default function Home() {
 
         <h1 className="mt-5 text-3xl font-semibold leading-[1.15] sm:text-[2.75rem]">
           Your company knows exactly who is allowed to approve a &pound;2m payment.
-          It has no equivalent answer for the agent that just raised one.
+          It has no answer for the AI agent that just raised one.
         </h1>
 
         <div className="u-prose mt-7 text-lg text-ink-body sm:text-xl dark:text-ink-body-dk">
           <p>
-            Most of what is called AI governance today is monitoring and reporting —
-            a careful account of what has already happened. An audit log is not a
-            control. It is a record of the moment the control was missing.
+            That gap isn&rsquo;t really about technology. It&rsquo;s what happens
+            when organisations meet a new idea with old thinking, either accepting
+            it too fast or rejecting it too fast.
           </p>
           <p>
-            The question I work on is the one asked earlier: when a system takes a
-            real action inside a business, what was it structurally permitted to do
-            before it did anything at all — and who decided that?
+            My work is deliberate. I take one hard question at a time and look at
+            it from every side: the builder&rsquo;s, the operator&rsquo;s, the
+            person whose work will change. I test what holds, drop what
+            doesn&rsquo;t, and turn what&rsquo;s left into something a team can
+            actually run.
+          </p>
+          <p>
+            Then I share all of it, the reasoning as well as the answer. Better
+            leaders, teams and organisations aren&rsquo;t built by being handed
+            conclusions. They&rsquo;re built by learning how to reach them.
           </p>
         </div>
 
@@ -229,23 +236,23 @@ export default function Home() {
           </article>
 
           <article className="flex flex-col rounded-lg border border-rule p-6 sm:p-7 dark:border-rule-dk">
-            <p className="u-eyebrow">Field Notes</p>
+            <p className="u-eyebrow">Field Notes · Working reference</p>
 
             <h2 className="mt-3 text-xl font-semibold leading-snug">
-              How a factory runs, on one page
+              The Factory as a System of Chains
             </h2>
 
             <p className="mt-4 mb-7 text-[0.95rem] text-ink-body dark:text-ink-body-dk">
-              An interactive map of the processes around a factory&rsquo;s shop
-              floor, with what is specific to Indian auto plants and how each
-              process connects to the others.
+              How an Indian automotive or auto-component plant runs: fifteen
+              chapters on its process chains, how each one hands over to the
+              next, and where things usually go wrong.
             </p>
 
             <Link
-              href="/work/field-notes/factory-process-map"
+              href="/work/field-notes/factory-chains"
               className="u-sans mt-auto inline-flex items-center gap-2 self-start rounded bg-ink px-5 py-3 text-sm font-semibold text-paper transition-opacity hover:opacity-90 dark:bg-ink-dk dark:text-paper-dk"
             >
-              Open the map
+              Read the reference
               <span aria-hidden="true">&rarr;</span>
             </Link>
           </article>
@@ -259,15 +266,15 @@ export default function Home() {
         <p className="u-eyebrow">Point of view</p>
 
         <h2 className="mt-3 text-2xl font-semibold sm:text-3xl">
-          Four ideas, and the arguments against them
+          Four views, and the strongest objection to each
         </h2>
 
         <div className="u-prose mt-5 text-ink-body dark:text-ink-body-dk">
           <p>
-            The governance gap. Why reliability cannot come from asking a
-            probabilistic system to be more careful. Why the bottleneck is almost
-            never the technology. And what happens to human judgement when the
-            routine work stops reaching it.
+            Why an idea isn&rsquo;t finished until it&rsquo;s practical. Why
+            reliability, and the right to act, sit outside the model. Why the
+            bottleneck is the organisation, not the technology. And the
+            second-order effects of AI that deserve an honest conversation.
           </p>
         </div>
 

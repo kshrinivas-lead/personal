@@ -1,6 +1,11 @@
 import type { MetadataRoute } from "next";
 import { GROUNDED_PUBLISHED, SITE_URL } from "@/config";
 import { CASES, casePath } from "@/content/cases";
+import {
+  BASE_PATH as FACTORY_CHAINS,
+  CHAPTERS as FACTORY_CHAPTERS,
+  chapterPath,
+} from "@/content/factory-chains/contents";
 
 /* Required under `output: export` — see robots.ts. */
 export const dynamic = "force-static";
@@ -34,6 +39,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.6,
       changeFrequency: "yearly" as const,
     },
+    { path: FACTORY_CHAINS, priority: 0.7, changeFrequency: "monthly" as const },
+    ...FACTORY_CHAPTERS.map((c) => ({
+      path: chapterPath(c.slug),
+      priority: 0.6,
+      changeFrequency: "monthly" as const,
+    })),
+    { path: `${FACTORY_CHAINS}/about`, priority: 0.4, changeFrequency: "yearly" as const },
+    { path: `${FACTORY_CHAINS}/changes`, priority: 0.4, changeFrequency: "monthly" as const },
     { path: "/governance", priority: 0.7, changeFrequency: "monthly" as const },
     {
       path: "/governance/autonomous-decision",

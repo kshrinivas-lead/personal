@@ -31,6 +31,10 @@ export default function FactoryProcessMap() {
           <a href={MAP_SRC} className="u-link">
             Open full page
           </a>
+          <span className="mx-3 text-ink-muted dark:text-ink-muted-dk">·</span>
+          <Link href="/work/field-notes/factory-chains" className="u-link">
+            Read the full reference: The Factory as a System of Chains
+          </Link>
         </p>
       </header>
 
