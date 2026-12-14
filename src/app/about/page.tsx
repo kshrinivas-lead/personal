@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/metadata";
 import Link from "next/link";
 import { CONTACT_EMAIL, GROUNDED_PUBLISHED } from "@/config";
+import { VisionDiagram } from "@/components/VisionDiagram";
 
 export const metadata: Metadata = pageMetadata({
   path: "/about",
@@ -75,6 +76,7 @@ export default function About() {
         <blockquote className="u-measure mt-5 border-l-2 border-rule-strong pl-5 text-lg italic leading-relaxed text-ink dark:border-rule-dk dark:text-ink-dk">
           <p>{VISION}</p>
         </blockquote>
+        <VisionDiagram />
         <dl className="mt-10 space-y-8">
           {VISION_PARTS.map((part) => (
             <div key={part.label} className="sm:flex sm:gap-8">
