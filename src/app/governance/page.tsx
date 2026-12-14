@@ -1,4 +1,5 @@
 import { PageTitle } from "@/components/PageTitle";
+import { InBrief } from "@/components/InBrief";
 import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/metadata";
 import { JsonLd, articleJsonLd } from "@/components/JsonLd";
@@ -121,6 +122,15 @@ export default function Governance() {
           they do — and why the answer is a new layer of the enterprise stack,
           not a feature of any existing one.
         </p>
+        <InBrief>
+          The Operational Authority Layer is the part of the enterprise stack
+          that decides, at the moment of action, whether an AI agent (or a
+          person) may commit a business action, such as approving a refund or
+          changing a customer record. It holds one authoritative view of each
+          entity&rsquo;s current state, checks every proposed action against
+          rules the business owns, and keeps a permanent record of what was
+          permitted, held or refused.
+        </InBrief>
         <p className="u-measure mt-5 text-ink-muted dark:text-ink-muted-dk">
           Every organisation has a physics to how it operates — natural laws
           defining what can happen, in what sequence, under what conditions. As

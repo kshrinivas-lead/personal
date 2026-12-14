@@ -1,4 +1,5 @@
 import { PageTitle } from "@/components/PageTitle";
+import { InBrief } from "@/components/InBrief";
 import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/metadata";
 import { JsonLd, articleJsonLd } from "@/components/JsonLd";
@@ -270,6 +271,13 @@ export default function OrgDesign() {
           Why enterprises need to rethink how work is arranged, what the
           alternative looks like, and what it costs.
         </p>
+        <InBrief>
+          The alternative is to organise work around functions rather than
+          departments. A function is a unit of work that creates value, such as
+          Order-to-Cash. Every function gets one named accountable owner,
+          authority stays where it already is, and whether a team, a tool or
+          the two together carry out the work becomes a detail.
+        </InBrief>
       </header>
 
       {/* The problem */}

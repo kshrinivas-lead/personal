@@ -1,4 +1,5 @@
 import { PageTitle } from "@/components/PageTitle";
+import { InBrief } from "@/components/InBrief";
 import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/metadata";
 import { JsonLd, articleJsonLd } from "@/components/JsonLd";
@@ -178,6 +179,16 @@ export default function AutonomousDecision() {
           Why governing what an AI system says is not the same as governing
           what it does — and what it actually takes to close that gap.
         </p>
+        <InBrief>
+          An autonomous decision is a business action an AI system commits on
+          its own: approving a claim, issuing a quote, modifying a record.
+          Governing it means attaching the rules to the entity being acted on,
+          not to each AI tool, so every agent is checked the same way. That
+          takes six properties together: universal state awareness,
+          deterministic permission, mandatory evaluation, designed human
+          checkpoints, permanent evidence, and authority that is reassessed
+          rather than granted forever.
+        </InBrief>
       </header>
 
       <section className="border-t border-rule py-12 sm:py-16 dark:border-rule-dk">

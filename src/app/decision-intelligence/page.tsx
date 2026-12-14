@@ -1,4 +1,5 @@
 import { PageTitle } from "@/components/PageTitle";
+import { InBrief } from "@/components/InBrief";
 import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/metadata";
 import { JsonLd, articleJsonLd } from "@/components/JsonLd";
@@ -90,6 +91,13 @@ export default function DecisionIntelligence() {
           Every organisation can produce a dashboard. Almost none can produce
           the reasoning behind their last big call.
         </p>
+        <InBrief>
+          Decision Intelligence is the discipline of turning information into
+          a choice someone can stand behind, and that someone else can learn
+          from. Most organisations are rigorous about gathering information
+          and informal about reasoning with it; Decision Intelligence builds
+          that missing half, and it is where AI actually helps.
+        </InBrief>
       </header>
 
       <section className="border-t border-rule py-12 sm:py-16 dark:border-rule-dk">
