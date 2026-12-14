@@ -1,6 +1,7 @@
+import { PageTitle } from "@/components/PageTitle";
 import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/metadata";
-import Link from "next/link";
+import { RowLink, RowList } from "@/components/RowLink";
 import { GROUNDED_PUBLISHED } from "@/config";
 
 export const metadata: Metadata = pageMetadata({
@@ -13,12 +14,10 @@ export const metadata: Metadata = pageMetadata({
 
 export default function Work() {
   return (
-    <div className="mx-auto max-w-3xl px-5 sm:px-8">
+    <div className="mx-auto max-w-5xl *:max-w-3xl px-5 sm:px-8">
       <header className="pt-16 pb-12 sm:pt-24 sm:pb-16">
         <p className="u-eyebrow">Work</p>
-        <h1 className="mt-4 text-3xl font-semibold sm:text-4xl">
-          What I build, and what I learn while building it
-        </h1>
+        <PageTitle title="What I build," accent="and what I learn while building it." />
       </header>
 
       <section className="border-t border-rule py-10 sm:py-12 dark:border-rule-dk">
@@ -28,21 +27,10 @@ export default function Work() {
           the AI investment in front of it.
         </p>
         {GROUNDED_PUBLISHED ? (
-          <ul className="mt-6 space-y-4">
-            <li>
-              <Link href="/grounded" className="u-link text-lg font-semibold">
-                Grounded — the framework
-              </Link>
-            </li>
-            <li>
-              <Link
-                href="/grounded/toolkit"
-                className="u-link text-lg font-semibold"
-              >
-                The toolkit
-              </Link>
-            </li>
-          </ul>
+          <RowList className="mt-6">
+            <RowLink href="/grounded" kind="Concept note" title="Grounded — the framework" />
+            <RowLink href="/grounded/toolkit" kind="Practice toolkit" title="The toolkit" />
+          </RowList>
         ) : (
           <p className="u-sans mt-6 text-sm text-ink-muted dark:text-ink-muted-dk">
             Coming soon.
@@ -56,30 +44,18 @@ export default function Work() {
           Working notes from understanding how a domain actually runs. Reference
           material, not argument.
         </p>
-        <ul className="mt-6 space-y-4">
-          <li>
-            <Link
-              href="/work/field-notes/factory-process-map"
-              className="u-link text-lg font-semibold"
-            >
-              How a factory runs, on one page
-            </Link>
-            <span className="u-sans ml-3 text-xs text-ink-muted dark:text-ink-muted-dk">
-              Interactive map · Indian auto plants
-            </span>
-          </li>
-          <li>
-            <Link
-              href="/work/field-notes/factory-chains"
-              className="u-link text-lg font-semibold"
-            >
-              The Factory as a System of Chains
-            </Link>
-            <span className="u-sans ml-3 text-xs text-ink-muted dark:text-ink-muted-dk">
-              Working reference · 15 chapters and a PDF
-            </span>
-          </li>
-        </ul>
+        <RowList className="mt-6">
+          <RowLink
+            href="/work/field-notes/factory-process-map"
+            kind="Interactive map · Indian auto plants"
+            title="How a factory runs, on one page"
+          />
+          <RowLink
+            href="/work/field-notes/factory-chains"
+            kind="Working reference · 15 chapters and a PDF"
+            title="The Factory as a System of Chains"
+          />
+        </RowList>
       </section>
     </div>
   );

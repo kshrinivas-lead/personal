@@ -1,3 +1,4 @@
+import { PageTitle } from "@/components/PageTitle";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { pageMetadata } from "@/lib/metadata";
@@ -31,13 +32,11 @@ const HOW = [
 
 export default function Cases() {
   return (
-    <div className="mx-auto max-w-3xl px-5 sm:px-8">
+    <div className="mx-auto max-w-5xl *:max-w-3xl px-5 sm:px-8">
       <header className="pt-16 pb-12 sm:pt-24 sm:pb-16">
         <p className="u-eyebrow">Cases · {SERIES_NAME}</p>
-        <h1 className="mt-4 text-3xl font-semibold sm:text-4xl">
-          Real decisions, and what you would have done
-        </h1>
-        <p className="u-measure mt-5 text-lg italic text-ink-body dark:text-ink-body-dk">
+        <PageTitle title="Real decisions," accent="and what you would have done." />
+        <p className="u-lead mt-7">
           {SERIES_BLURB}
         </p>
       </header>

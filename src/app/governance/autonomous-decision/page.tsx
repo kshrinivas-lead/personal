@@ -1,3 +1,4 @@
+import { PageTitle } from "@/components/PageTitle";
 import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/metadata";
 import Link from "next/link";
@@ -159,13 +160,11 @@ const CHECKLIST = [
 
 export default function AutonomousDecision() {
   return (
-    <div className="mx-auto max-w-3xl px-5 sm:px-8">
+    <div className="mx-auto max-w-5xl *:max-w-3xl px-5 sm:px-8">
       <header className="pt-16 pb-12 sm:pt-24 sm:pb-16">
         <p className="u-eyebrow">Article · Governance architecture series</p>
-        <h1 className="mt-4 text-3xl font-semibold sm:text-4xl">
-          The physics of an autonomous decision
-        </h1>
-        <p className="u-measure mt-5 text-lg italic text-ink-body dark:text-ink-body-dk">
+        <PageTitle title="The physics" accent="of an autonomous decision." />
+        <p className="u-lead mt-7">
           Why governing what an AI system says is not the same as governing
           what it does — and what it actually takes to close that gap.
         </p>

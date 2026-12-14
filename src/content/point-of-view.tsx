@@ -19,8 +19,12 @@ export type Idea = {
   objection: string;
 };
 
+/* The page opens like the home page: a plain claim, then its italic answer,
+   then one quiet sentence on why. */
+export const POV_HEADLINE = "These are views, not predictions.";
+export const POV_ACCENT = "Each one comes with the strongest objection I know.";
 export const POV_INTRO =
-  "These are views, not predictions. I share them to help leaders, teams and organisations think more clearly about AI. Each one comes with the strongest objection I know, because seeing the other side is part of the point.";
+  "Seeing the other side is part of the point. I share them to help leaders, teams and organisations think more clearly about AI.";
 
 export const IDEAS: Idea[] = [
   {

@@ -1,3 +1,4 @@
+import { PageTitle } from "@/components/PageTitle";
 import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/metadata";
 import { CONTACT_EMAIL } from "@/config";
@@ -12,19 +13,25 @@ export const metadata: Metadata = pageMetadata({
 
 export default function Contact() {
   return (
-    <div className="mx-auto max-w-3xl px-5 sm:px-8">
+    <div className="mx-auto max-w-5xl *:max-w-3xl px-5 sm:px-8">
       <section className="py-20 sm:py-28">
         <p className="u-eyebrow">Contact</p>
 
-        <h1 className="mt-4 break-words text-2xl font-semibold sm:text-4xl">
-          <a href={`mailto:${CONTACT_EMAIL}`} className="u-link">
-            {CONTACT_EMAIL}
-          </a>
-        </h1>
+        <PageTitle
+          title="No form, no booking widget."
+          accent={
+            /* Let a narrow screen break the address after the @, never
+               inside a word. */
+            <a href={`mailto:${CONTACT_EMAIL}`} className="u-link">
+              {CONTACT_EMAIL.split("@")[0]}@<wbr />
+              {CONTACT_EMAIL.split("@")[1]}
+            </a>
+          }
+        />
 
         <div className="u-prose u-measure mt-8 text-ink-body dark:text-ink-body-dk">
           <p>
-            No form, no booking widget. Write if you have an AI investment you are
+            Write if you have an AI investment you are
             weighing, a governance problem you are stuck on, a room you would like
             me to speak to — or an argument you want tested before you take it to
             your board.

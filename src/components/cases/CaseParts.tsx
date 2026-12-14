@@ -1,3 +1,4 @@
+import { PageTitle } from "@/components/PageTitle";
 import type { ReactNode } from "react";
 import Link from "next/link";
 import { type Case, SERIES_NAME, formatDate } from "@/content/cases";
@@ -18,12 +19,16 @@ import { type Case, SERIES_NAME, formatDate } from "@/content/cases";
 export function CaseHeader({
   c,
   subtitle,
+  split,
   epigraph,
   note,
   children,
 }: {
   c: Case;
   subtitle: string;
+  /** The title cut into its plain and italic halves, when the subtitle is
+      too long to sit in the title as its italic half. */
+  split?: [string, string];
   epigraph?: ReactNode;
   /** Standing note shown under the intro, e.g. that allegations are unproven. */
   note?: ReactNode;
@@ -38,10 +43,14 @@ export function CaseHeader({
         </Link>{" "}
         · {SERIES_NAME}
       </p>
-      <h1 className="mt-4 text-3xl font-semibold sm:text-4xl">{c.title}</h1>
-      <p className="u-measure mt-4 text-lg italic text-ink-body dark:text-ink-body-dk">
-        {subtitle}
-      </p>
+      {split ? (
+        <>
+          <PageTitle title={split[0]} accent={split[1]} />
+          <p className="u-lead mt-7">{subtitle}</p>
+        </>
+      ) : (
+        <PageTitle title={`${c.title}.`} accent={`${subtitle}.`} />
+      )}
 
       <p className="u-sans mt-6 flex flex-wrap items-center gap-x-3 gap-y-2 text-sm text-ink-muted dark:text-ink-muted-dk">
         <span>By Shrinivas Kulkarni</span>

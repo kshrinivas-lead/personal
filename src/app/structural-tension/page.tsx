@@ -1,3 +1,4 @@
+import { PageTitle } from "@/components/PageTitle";
 import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/metadata";
 import Link from "next/link";
@@ -357,13 +358,14 @@ function WorkbookDownload() {
 
 export default function StructuralTension() {
   return (
-    <div className="mx-auto max-w-3xl px-5 sm:px-8">
+    <div className="mx-auto max-w-5xl *:max-w-3xl px-5 sm:px-8">
       <header className="pt-16 pb-12 sm:pt-24 sm:pb-16">
         <p className="u-eyebrow">Article · Organisation design series</p>
-        <h1 className="mt-4 text-3xl font-semibold sm:text-4xl">
-          Structural Tension Framework for Today&rsquo;s Organizations
-        </h1>
-        <p className="u-measure mt-5 text-lg italic text-ink-body dark:text-ink-body-dk">
+        <PageTitle
+          title="Structural Tension Framework"
+          accent="for Today’s Organizations."
+        />
+        <p className="u-lead mt-7">
           Robert Fritz&rsquo;s ideas as a set of questions a leadership team can
           work through, adapted for how organizations and workforces operate
           today.

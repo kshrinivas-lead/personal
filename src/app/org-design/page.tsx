@@ -1,3 +1,4 @@
+import { PageTitle } from "@/components/PageTitle";
 import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/metadata";
 import Link from "next/link";
@@ -251,13 +252,11 @@ function Bullets({
 
 export default function OrgDesign() {
   return (
-    <div className="mx-auto max-w-3xl px-5 sm:px-8">
+    <div className="mx-auto max-w-5xl *:max-w-3xl px-5 sm:px-8">
       <header className="pt-16 pb-12 sm:pt-24 sm:pb-16">
         <p className="u-eyebrow">Article · Organisation design series</p>
-        <h1 className="mt-4 text-3xl font-semibold sm:text-4xl">
-          Your org chart is a record of old reasons
-        </h1>
-        <p className="u-measure mt-5 text-lg italic text-ink-body dark:text-ink-body-dk">
+        <PageTitle title="Your org chart" accent="is a record of old reasons." />
+        <p className="u-lead mt-7">
           Why enterprises need to rethink how work is arranged, what the
           alternative looks like, and what it costs.
         </p>

@@ -1,3 +1,4 @@
+import { PageTitle } from "@/components/PageTitle";
 import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/metadata";
 import Link from "next/link";
@@ -160,16 +161,16 @@ const IMPLICATIONS = [
 
 export default function InsideTheMachine() {
   return (
-    <div className="mx-auto max-w-3xl px-5 sm:px-8">
+    <div className="mx-auto max-w-5xl *:max-w-3xl px-5 sm:px-8">
       <JsonLd data={articleJsonLd} />
 
       <header className="pt-16 pb-12 sm:pt-24 sm:pb-16">
         <p className="u-eyebrow">Handbook · AI, explained for business</p>
-        <h1 className="mt-4 text-3xl font-semibold sm:text-4xl">
-          Inside the Machine: How Neural Networks Think, and Why We Still
-          Can&rsquo;t Fully Explain Them
-        </h1>
-        <p className="u-measure mt-5 text-lg italic text-ink-body dark:text-ink-body-dk">
+        <PageTitle
+          title="Inside the Machine:"
+          accent="How Neural Networks Think."
+        />
+        <p className="u-lead mt-7">
           Every organisation using AI today relies on systems that even their
           creators cannot fully explain. This handbook shows, in plain language
           and with worked examples, how AI language models work under the hood,

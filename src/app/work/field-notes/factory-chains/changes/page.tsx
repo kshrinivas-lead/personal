@@ -21,11 +21,11 @@ export const metadata: Metadata = pageMetadata({
 
 export default function Changes() {
   return (
-    <article className="mx-auto max-w-3xl px-5 pb-8 sm:px-8">
+    <article className="mx-auto max-w-5xl *:max-w-3xl px-5 pb-8 sm:px-8">
       <header className="pt-12 pb-8 sm:pt-16">
         <Breadcrumb trail={[HUB_CRUMB, { label: "Change log" }]} />
-        <h1 className="mt-8 text-3xl font-semibold sm:text-4xl">Change log</h1>
-        <p className="u-measure mt-4 text-lg italic text-ink-body dark:text-ink-body-dk">
+        <h1 className="mt-8 u-display text-[2.1rem] sm:text-5xl">Change log</h1>
+        <p className="u-standfirst mt-4">
           Corrections and new chapters, newest first.
         </p>
       </header>

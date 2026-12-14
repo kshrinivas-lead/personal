@@ -1,3 +1,4 @@
+import { PageTitle } from "@/components/PageTitle";
 import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/metadata";
 import Link from "next/link";
@@ -30,19 +31,17 @@ export const metadata: Metadata = pageMetadata({
  */
 export default function ToolkitPage() {
   return (
-    <div className="mx-auto max-w-3xl px-5 sm:px-8">
+    <div className="mx-auto max-w-5xl *:max-w-3xl px-5 sm:px-8">
       <JsonLd data={toolkitJsonLd} />
 
       <header className="pt-14 pb-12 sm:pt-20 sm:pb-16">
         <p className="u-eyebrow">Practice Toolkit · Version 1.0</p>
 
-        <h1 className="mt-4 text-4xl font-semibold sm:text-5xl">
-          The Grounded Practice Toolkit
-        </h1>
+        <PageTitle title="The Grounded Practice Toolkit." accent="Eight artifacts. One method." />
 
-        <p className="mt-3 text-xl italic text-ink-muted sm:text-2xl dark:text-ink-muted-dk">
-          Eight artifacts. One method. Everything needed to run an assessment —
-          from the engagement letter to the board one-pager.
+        <p className="u-lead mt-7">
+          Everything needed to run an assessment — from the engagement letter
+          to the board one-pager.
         </p>
 
         <div className="u-prose mt-8 text-ink-body dark:text-ink-body-dk">

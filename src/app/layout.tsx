@@ -10,6 +10,9 @@ import { DEFAULT_OG_IMAGE, SITE_DESCRIPTION, SITE_TITLE } from "@/lib/metadata";
 
 const sourceSerif = Source_Serif_4({
   subsets: ["latin"],
+  /* Italic is loaded for real, not synthesised: the hero sets one phrase in
+     serif italic against a sans headline. */
+  style: ["normal", "italic"],
   display: "swap",
   variable: "--font-source-serif",
 });

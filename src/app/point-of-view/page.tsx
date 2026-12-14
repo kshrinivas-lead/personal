@@ -1,6 +1,7 @@
+import { PageTitle } from "@/components/PageTitle";
 import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/metadata";
-import { IDEAS, POV_INTRO } from "@/content/point-of-view";
+import { IDEAS, POV_ACCENT, POV_HEADLINE, POV_INTRO } from "@/content/point-of-view";
 
 export const metadata: Metadata = pageMetadata({
   path: "/point-of-view",
@@ -12,10 +13,11 @@ export const metadata: Metadata = pageMetadata({
 
 export default function PointOfView() {
   return (
-    <div className="mx-auto max-w-3xl px-5 sm:px-8">
-      <header className="pt-16 pb-8 sm:pt-24 sm:pb-10">
-        <h1 className="text-3xl font-semibold sm:text-4xl">Point of view</h1>
-        <p className="u-measure mt-5 text-lg italic text-ink-body dark:text-ink-body-dk">{POV_INTRO}</p>
+    <div className="mx-auto max-w-5xl *:max-w-3xl px-5 sm:px-8">
+      <header className="pt-16 pb-10 sm:pt-24 sm:pb-14">
+        <p className="u-eyebrow">Point of view</p>
+        <PageTitle title={POV_HEADLINE} accent={POV_ACCENT} />
+        <p className="u-lead mt-7">{POV_INTRO}</p>
       </header>
 
       <div className="grid gap-5 pb-8">

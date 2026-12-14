@@ -76,8 +76,8 @@ export function ChapterHeader({
       <div>
         <Breadcrumb trail={[HUB_CRUMB, { label: c.title }]} />
         <p className="u-eyebrow mt-8">{c.tag}</p>
-        <h1 className="mt-3 text-3xl font-semibold sm:text-4xl">{c.title}</h1>
-        <p className="u-measure mt-4 text-lg italic text-ink-body dark:text-ink-body-dk">{c.lead}</p>
+        <h1 className="mt-3 u-display text-[2.1rem] sm:text-5xl">{c.title}</h1>
+        <p className="u-standfirst mt-4">{c.lead}</p>
         <ReferenceNote />
         <p className={`u-sans mt-3 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm ${MUTED}`}>
           <span>{minutes} min read</span>

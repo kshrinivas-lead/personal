@@ -141,6 +141,46 @@
 
   .dark .u-eyebrow { color: var(--color-ink-muted-dk); }
 
+  /* Page titles. Sans, large and tight: the claim. The standfirst under it is
+     the serif italic answer. The pairing is the site's signature, set at its
+     largest in the home-page hero. Body headings (h2 and below) stay serif. */
+  .u-display {
+    font-family: var(--font-sans);
+    font-weight: 600;
+    letter-spacing: -0.03em;
+    line-height: 1.06;
+  }
+
+  .u-standfirst {
+    max-width: 40rem;
+    font-family: var(--font-serif);
+    font-style: italic;
+    font-size: 1.25rem;
+    line-height: 1.45;
+    color: var(--color-ink-muted);
+  }
+
+  @media (min-width: 40rem) {
+    .u-standfirst { font-size: 1.4375rem; }
+  }
+
+  .dark .u-standfirst { color: var(--color-ink-muted-dk); }
+
+  /* The plain paragraph under a split title (PageTitle). The italic is already
+     in the title, so the lead is upright. */
+  .u-lead {
+    max-width: 36rem;
+    font-size: 1.125rem;
+    line-height: 1.6;
+    color: var(--color-ink-body);
+  }
+
+  @media (min-width: 40rem) {
+    .u-lead { font-size: 1.25rem; }
+  }
+
+  .dark .u-lead { color: var(--color-ink-body-dk); }
+
   /* The reading measure. ~68 characters. */
   .u-measure { max-width: 34rem; }
 

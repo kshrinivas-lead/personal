@@ -1,3 +1,4 @@
+import { PageTitle } from "@/components/PageTitle";
 import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/metadata";
 import Link from "next/link";
@@ -101,13 +102,11 @@ function PullQuote({ cite, children }: { cite: string; children: React.ReactNode
 
 export default function Governance() {
   return (
-    <div className="mx-auto max-w-3xl px-5 sm:px-8">
+    <div className="mx-auto max-w-5xl *:max-w-3xl px-5 sm:px-8">
       <header className="pt-16 pb-12 sm:pt-24 sm:pb-16">
         <p className="u-eyebrow">Public brief · Governance architecture series</p>
-        <h1 className="mt-4 text-3xl font-semibold sm:text-4xl">
-          The Operational Authority Layer for Enterprise AI
-        </h1>
-        <p className="u-measure mt-5 text-lg italic text-ink-body dark:text-ink-body-dk">
+        <PageTitle title="The Operational Authority Layer" accent="for Enterprise AI." />
+        <p className="u-lead mt-7">
           Why governing what AI systems say is not the same as governing what
           they do — and why the answer is a new layer of the enterprise stack,
           not a feature of any existing one.

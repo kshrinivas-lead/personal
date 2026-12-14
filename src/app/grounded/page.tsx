@@ -1,3 +1,4 @@
+import { PageTitle } from "@/components/PageTitle";
 import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/metadata";
 import Link from "next/link";
@@ -49,7 +50,7 @@ function Section({
 
 export default function GroundedPage() {
   return (
-    <div className="mx-auto max-w-3xl px-5 sm:px-8">
+    <div className="mx-auto max-w-5xl *:max-w-3xl px-5 sm:px-8">
       <JsonLd data={groundedJsonLd} />
 
       {/* ---- Opening ------------------------------------------------------- */}
@@ -58,11 +59,11 @@ export default function GroundedPage() {
           Concept Note v1.0 · Practice Toolkit v1.0 · Published for comment
         </p>
 
-        <h1 className="mt-4 text-4xl font-semibold sm:text-5xl">Grounded</h1>
+        <PageTitle title="Grounded." accent="Is the organisation ready for this AI investment?" />
 
-        <p className="mt-3 text-xl italic text-ink-muted sm:text-2xl dark:text-ink-muted-dk">
+        <p className="u-lead mt-7">
           A framework for testing whether an organisation is ready for the AI
-          investment in front of it
+          investment in front of it.
         </p>
 
         <div className="u-prose mt-8 text-ink-body dark:text-ink-body-dk">

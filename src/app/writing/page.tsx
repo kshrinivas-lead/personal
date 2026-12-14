@@ -1,6 +1,8 @@
+import { PageTitle } from "@/components/PageTitle";
 import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/metadata";
 import Link from "next/link";
+import { RowLink, RowList } from "@/components/RowLink";
 import { CASES, SERIES_NAME, casePath } from "@/content/cases";
 
 export const metadata: Metadata = pageMetadata({
@@ -94,15 +96,13 @@ const SERIES: Series[] = [
 
 export default function Writing() {
   return (
-    <div className="mx-auto max-w-3xl px-5 sm:px-8">
+    <div className="mx-auto max-w-5xl *:max-w-3xl px-5 sm:px-8">
       <header className="pt-16 pb-12 sm:pt-24 sm:pb-16">
         <p className="u-eyebrow">Writing</p>
-        <h1 className="mt-4 text-3xl font-semibold sm:text-4xl">
-          Essays on how organisations reason, decide, and govern
-        </h1>
-        <p className="u-measure mt-5 text-lg italic text-ink-body dark:text-ink-body-dk">
-          Grouped by series. Each piece stands alone.
-        </p>
+        <PageTitle
+          title="Essays on how organisations reason, decide, and govern."
+          accent="Grouped by series. Each piece stands alone."
+        />
       </header>
 
       {SERIES.map((s) => (
@@ -114,22 +114,15 @@ export default function Writing() {
           <p className="u-measure mt-3 text-ink-body dark:text-ink-body-dk">
             {s.blurb}
           </p>
-          <ul className="mt-6 space-y-4">
+          <RowList className="mt-6">
             {s.pieces.map((p) => (
-              <li key={p.href}>
-                <Link href={p.href} className="u-link text-lg font-semibold">
-                  {p.title}
-                </Link>
-                <span className="u-sans ml-3 text-xs text-ink-muted dark:text-ink-muted-dk">
-                  {p.kind}
-                </span>
-              </li>
+              <RowLink key={p.href} href={p.href} kind={p.kind} title={p.title} />
             ))}
-          </ul>
+          </RowList>
           {s.more && (
             <Link
               href={s.more.href}
-              className="u-link u-sans mt-6 inline-block text-sm font-semibold"
+              className="u-link u-sans mt-4 inline-block text-sm font-semibold"
             >
               {s.more.label} &rarr;
             </Link>

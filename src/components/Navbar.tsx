@@ -2,15 +2,12 @@
 import Link from "next/link";
 import { Disclosure } from "@headlessui/react";
 import ThemeChanger from "./DarkSwitch";
+import { CONTACT_LINK, NAVIGATION, externalProps } from "./navigation";
 
-const navigation = [
-  { name: "Point of View", href: "/point-of-view" },
-  { name: "Writing", href: "/writing" },
-  { name: "Cases", href: "/cases" },
-  { name: "Work", href: "/work" },
-  { name: "About", href: "/about" },
-  { name: "Contact", href: "/contact" },
-];
+/* Contact is the one action, so it is drawn as one. Cases are reached
+   through Writing and the home page. */
+const navigation = NAVIGATION;
+const contact = CONTACT_LINK;
 
 export const Navbar = () => {
   return (
@@ -28,11 +25,19 @@ export const Navbar = () => {
             <Link
               key={item.href}
               href={item.href}
+              {...externalProps(item)}
               className="u-sans rounded px-3 py-2 text-sm text-ink-muted transition-colors hover:text-ink dark:text-ink-muted-dk dark:hover:text-ink-dk"
             >
               {item.name}
+              {item.external && <span aria-hidden="true"> &#8599;</span>}
             </Link>
           ))}
+          <Link
+            href={contact.href}
+            className="u-sans ml-3 rounded border border-ink px-4 py-1.5 text-sm font-semibold text-ink transition-colors hover:bg-ink hover:text-paper dark:border-ink-dk dark:text-ink-dk dark:hover:bg-ink-dk dark:hover:text-paper-dk"
+          >
+            {contact.name}
+          </Link>
           <div className="ml-2">
             <ThemeChanger />
           </div>
@@ -64,14 +69,16 @@ export const Navbar = () => {
                 </Disclosure.Button>
 
                 <Disclosure.Panel className="absolute left-0 right-0 top-full z-40 border-b border-rule bg-paper px-5 pb-5 dark:border-rule-dk dark:bg-paper-dk">
-                  {navigation.map((item) => (
+                  {[...navigation, contact].map((item) => (
                     <Disclosure.Button
                       key={item.href}
                       as={Link}
                       href={item.href}
+                      {...externalProps(item)}
                       className="u-sans block border-b border-rule py-3 text-base text-ink-body last:border-0 dark:border-rule-dk dark:text-ink-body-dk"
                     >
                       {item.name}
+                      {item.external && <span aria-hidden="true"> &#8599;</span>}
                     </Disclosure.Button>
                   ))}
                 </Disclosure.Panel>

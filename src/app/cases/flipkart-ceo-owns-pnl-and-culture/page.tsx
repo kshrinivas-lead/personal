@@ -1,3 +1,4 @@
+import { PageTitle } from "@/components/PageTitle";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { pageMetadata } from "@/lib/metadata";
@@ -81,11 +82,12 @@ const articleJsonLd = {
 
 export default function FlipkartCase() {
   return (
-    <div className="mx-auto max-w-3xl px-5 sm:px-8">
+    <div className="mx-auto max-w-5xl *:max-w-3xl px-5 sm:px-8">
       <JsonLd data={articleJsonLd} />
 
       <CaseHeader
         c={CASE}
+        split={["A CEO Owns", "P&L and Culture."]}
         subtitle="What Kalyan Krishnamurthy’s exit from Flipkart teaches about accountability for causes that seem external"
         epigraph={
           <>

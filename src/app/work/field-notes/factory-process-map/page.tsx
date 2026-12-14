@@ -1,3 +1,4 @@
+import { PageTitle } from "@/components/PageTitle";
 import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/metadata";
 import Link from "next/link";
@@ -17,10 +18,8 @@ export default function FactoryProcessMap() {
     <div className="mx-auto max-w-6xl px-5 sm:px-8">
       <header className="pt-16 pb-8 sm:pt-24 sm:pb-10">
         <p className="u-eyebrow">Field Notes</p>
-        <h1 className="mt-4 text-3xl font-semibold sm:text-4xl">
-          How a factory runs, on one page
-        </h1>
-        <p className="u-measure mt-5 text-lg italic text-ink-body dark:text-ink-body-dk">
+        <PageTitle title="How a factory runs," accent="on one page." />
+        <p className="u-lead mt-7">
           A first step in understanding the domain before automating it.
         </p>
         <p className="u-sans mt-4 text-sm">

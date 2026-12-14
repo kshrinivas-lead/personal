@@ -1,3 +1,4 @@
+import { PageTitle } from "@/components/PageTitle";
 import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/metadata";
 import Link from "next/link";
@@ -56,13 +57,11 @@ const VISION_PARTS = [
 
 export default function About() {
   return (
-    <div className="mx-auto max-w-3xl px-5 sm:px-8">
+    <div className="mx-auto max-w-5xl *:max-w-3xl px-5 sm:px-8">
       <header className="pt-16 pb-12 sm:pt-24 sm:pb-16">
         <p className="u-eyebrow">About</p>
-        <h1 className="mt-4 text-3xl font-semibold sm:text-4xl">
-          Twenty-six years, one direction of travel
-        </h1>
-        <div className="u-prose u-measure mt-6 text-lg text-ink-body dark:text-ink-body-dk">
+        <PageTitle title="Twenty-six years," accent="one direction of travel." />
+        <div className="u-prose u-lead mt-7">
           <p>
             I am Shrinivas Kulkarni. I work at the point where enterprise technology
             meets organisational reality — the place where large investments are made

@@ -1,3 +1,4 @@
+import { PageTitle } from "@/components/PageTitle";
 import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/metadata";
 import Link from "next/link";
@@ -68,14 +69,14 @@ const CHECKLIST = [
 
 export default function DecisionIntelligence() {
   return (
-    <div className="mx-auto max-w-3xl px-5 sm:px-8">
+    <div className="mx-auto max-w-5xl *:max-w-3xl px-5 sm:px-8">
       <header className="pt-16 pb-12 sm:pt-24 sm:pb-16">
         <p className="u-eyebrow">Article · Decision Intelligence series</p>
-        <h1 className="mt-4 text-3xl font-semibold sm:text-4xl">
-          Decision Intelligence — why most organisations have data, not
-          decisions
-        </h1>
-        <p className="u-measure mt-5 text-lg italic text-ink-body dark:text-ink-body-dk">
+        <PageTitle
+          title="Decision Intelligence:"
+          accent="why most organisations have data, not decisions."
+        />
+        <p className="u-lead mt-7">
           Every organisation can produce a dashboard. Almost none can produce
           the reasoning behind their last big call.
         </p>

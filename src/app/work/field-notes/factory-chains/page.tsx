@@ -1,3 +1,4 @@
+import { PageTitle } from "@/components/PageTitle";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { pageMetadata } from "@/lib/metadata";
@@ -93,8 +94,8 @@ export default function FactoryChainsHub() {
           ]}
         />
         <p className="u-eyebrow mt-8">Field Notes · Working reference · {PDF.edition}</p>
-        <h1 className="mt-3 text-3xl font-semibold sm:text-5xl">{BOOK_TITLE}</h1>
-        <p className="u-measure mt-5 text-xl italic text-ink-body dark:text-ink-body-dk">
+        <PageTitle className="mt-4" title="The Factory" accent="as a System of Chains." />
+        <p className="u-lead mt-7">
           How the processes of an Indian automotive and auto-component plant work today, and how each one
           hands over to the next.
         </p>

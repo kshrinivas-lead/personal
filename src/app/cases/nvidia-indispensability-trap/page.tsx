@@ -78,11 +78,12 @@ const articleJsonLd = {
 
 export default function NvidiaCase() {
   return (
-    <div className="mx-auto max-w-3xl px-5 sm:px-8">
+    <div className="mx-auto max-w-5xl *:max-w-3xl px-5 sm:px-8">
       <JsonLd data={articleJsonLd} />
 
       <CaseHeader
         c={CASE}
+        split={["The Indispensability Trap:", "Nvidia’s 26 Days."]}
         subtitle="A case study and an argument"
         epigraph={
           <>
