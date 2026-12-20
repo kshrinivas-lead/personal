@@ -1,33 +1,32 @@
 # Shrinivas Kulkarni
 
-> Twenty-six years in enterprise technology, spent on one question: when AI starts taking real actions inside a business, who decided it was allowed to? Business Head, AI; visiting faculty, Symbiosis; Stanford LEAD. Essays, frameworks and case studies on AI governance, AI investment readiness, decision-making and organisation design. Everything here is free to read and written in British English.
+> Twenty-six years in enterprise technology, asking one question: what must an organisation become when AI can do the work? Business Head, AI; visiting faculty, Symbiosis; Stanford LEAD. The work is grouped by four angles on that question: getting ready, governing, reorganising and preparing leaders. Frameworks, essays, cases and field notes, all free to read and written in British English.
 
 Key ideas, in brief:
 - Governing what an AI system says is not the same as governing what it does. AI agents that take actions need an operational authority layer: one place that records who authorised an action, within what limits, and enforces it.
 - Most AI investments fail because the organisational foundation was never tested before the money was committed, not because the technology is weak. Grounded is an open framework for that test.
 - The bottleneck for AI in most organisations is the organisation, not the model.
 
-## Frameworks
-- [Grounded: an open AI readiness assessment framework](https://shrini.tuvisminds.com/grounded/): ten blocks, thirty evidence questions and three hard gates that test whether an organisation is ready for an AI investment. Licensed CC BY 4.0.
-- [The Grounded Practice Toolkit](https://shrini.tuvisminds.com/grounded/toolkit/): eight free, editable artifacts for running a Grounded assessment, from engagement letter to board one-pager.
-- [Structural Tension Framework for Organizations](https://shrini.tuvisminds.com/structural-tension/): Robert Fritz's structural tension turned into questions a leadership team can work through, with a workbook.
-
-## AI governance
-- [AI Agent Governance: The Operational Authority Layer](https://shrini.tuvisminds.com/governance/): why governing AI actions needs a new layer of the enterprise stack, and the properties that layer must have.
-- [The Physics of an Autonomous Decision](https://shrini.tuvisminds.com/governance/autonomous-decision/): what it takes to make an AI agent's decisions authorised, bounded and auditable.
-- [Inside the Machine](https://shrini.tuvisminds.com/writing/inside-the-machine/): a free, plain-language handbook for business leaders on how neural networks and language models work, and on mechanistic interpretability.
-
-## Essays
-- [Decision Intelligence: why most organisations have data, not decisions](https://shrini.tuvisminds.com/decision-intelligence/)
-- [Organisation design: your org chart is a record of old reasons](https://shrini.tuvisminds.com/org-design/)
+## Point of view
 - [Point of view](https://shrini.tuvisminds.com/point-of-view/): four views on AI in organisations, each with the strongest objection to it.
 
-## Cases
-- [Cases: leadership and board decisions](https://shrini.tuvisminds.com/cases/): real decisions, written neutrally first, then argued.
-- [A CEO Owns P&L and Culture](https://shrini.tuvisminds.com/cases/flipkart-ceo-owns-pnl-and-culture/): Kalyan Krishnamurthy's exit from Flipkart and accountability for causes that seem external.
-- [The Indispensability Trap: Nvidia's 26 Days](https://shrini.tuvisminds.com/cases/nvidia-indispensability-trap/): a board, a founder's resignation and his reinstatement.
+## Getting ready: is the organisation ready to start?
+- [Getting ready](https://shrini.tuvisminds.com/work/getting-ready/)
+- [Grounded: an open AI readiness assessment framework](https://shrini.tuvisminds.com/grounded/): ten blocks, thirty evidence questions and three hard gates that test whether an organisation is ready for an AI investment. Licensed CC BY 4.0.
+- [The Grounded Practice Toolkit](https://shrini.tuvisminds.com/grounded/toolkit/): eight free, editable artifacts for running a Grounded assessment, from engagement letter to board one-pager.
 
-## Field notes: how an Indian auto plant works
+## Governing: who decides once AI acts?
+- [Governing](https://shrini.tuvisminds.com/work/governing/)
+- [AI Agent Governance: The Operational Authority Layer](https://shrini.tuvisminds.com/governance/): why governing AI actions needs a new layer of the enterprise stack, and the properties that layer must have.
+- [The Physics of an Autonomous Decision](https://shrini.tuvisminds.com/governance/autonomous-decision/): what it takes to make an AI agent's decisions authorised, bounded and auditable.
+- [Decision Intelligence: why most organisations have data, not decisions](https://shrini.tuvisminds.com/decision-intelligence/)
+
+## Reorganising: how should work be organised?
+- [Reorganising](https://shrini.tuvisminds.com/work/reorganising/)
+- [Organisation design: your org chart is a record of old reasons](https://shrini.tuvisminds.com/org-design/)
+- [Structural Tension Framework for Organizations](https://shrini.tuvisminds.com/structural-tension/): Robert Fritz's structural tension turned into questions a leadership team can work through, with a workbook.
+
+### Field notes: how an Indian auto plant works
 - [The Factory as a System of Chains](https://shrini.tuvisminds.com/work/field-notes/factory-chains/): a working reference on the processes of an Indian automotive and auto-component plant and how each hands over to the next.
 - [How a factory runs, on one page](https://shrini.tuvisminds.com/work/field-notes/factory-process-map/): an interactive process map.
 - [Production Execution](https://shrini.tuvisminds.com/work/field-notes/factory-chains/production-execution/)
@@ -46,8 +45,15 @@ Key ideas, in brief:
 - [Variations by Plant Type](https://shrini.tuvisminds.com/work/field-notes/factory-chains/variations-by-plant-type/)
 - [Glossary and Document Index](https://shrini.tuvisminds.com/work/field-notes/factory-chains/glossary/)
 
+## Preparing leaders: who will lead it?
+- [Preparing leaders](https://shrini.tuvisminds.com/work/leaders/)
+- [Inside the Machine](https://shrini.tuvisminds.com/writing/inside-the-machine/): a free, plain-language handbook for business leaders on how neural networks and language models work, and on mechanistic interpretability.
+- [Cases: leadership and board decisions](https://shrini.tuvisminds.com/cases/): real decisions, written neutrally first, then argued, with discussion questions for classes.
+- [A CEO Owns P&L and Culture](https://shrini.tuvisminds.com/cases/flipkart-ceo-owns-pnl-and-culture/): Kalyan Krishnamurthy's exit from Flipkart and accountability for causes that seem external.
+- [The Indispensability Trap: Nvidia's 26 Days](https://shrini.tuvisminds.com/cases/nvidia-indispensability-trap/): a board, a founder's resignation and his reinstatement.
+
 ## About
 - [About Shrinivas Kulkarni](https://shrini.tuvisminds.com/about/)
-- [Work](https://shrini.tuvisminds.com/work/) and [Writing](https://shrini.tuvisminds.com/writing/): indexes of everything above.
+- [The work](https://shrini.tuvisminds.com/work/): everything above, grouped by the four angles.
 - [Contact](https://shrini.tuvisminds.com/contact/)
 - [LinkedIn](https://www.linkedin.com/in/kshrinivas2000/)

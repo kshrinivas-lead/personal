@@ -88,7 +88,7 @@ export default function FactoryChainsHub() {
       <header className="pt-12 pb-10 sm:pt-16">
         <Breadcrumb
           trail={[
-            { href: "/work", label: "Work" },
+            { href: "/work/reorganising", label: "Reorganising" },
             { label: "Field Notes" },
             { label: "Factory reference" },
           ]}

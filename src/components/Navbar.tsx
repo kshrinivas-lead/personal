@@ -2,10 +2,11 @@
 import Link from "next/link";
 import { Disclosure } from "@headlessui/react";
 import ThemeChanger from "./DarkSwitch";
-import { CONTACT_LINK, NAVIGATION, externalProps } from "./navigation";
+import { CONTACT_LINK, LINKEDIN, NAVIGATION, externalProps } from "./navigation";
 
 /* Contact is the one action, so it is drawn as one. Cases are reached
-   through Writing and the home page. */
+   through Preparing leaders and the home page. LinkedIn is in the mobile
+   menu and the footer, not the desktop header, which has no room for it. */
 const navigation = NAVIGATION;
 const contact = CONTACT_LINK;
 
@@ -69,7 +70,7 @@ export const Navbar = () => {
                 </Disclosure.Button>
 
                 <Disclosure.Panel className="absolute left-0 right-0 top-full z-40 border-b border-rule bg-paper px-5 pb-5 dark:border-rule-dk dark:bg-paper-dk">
-                  {[...navigation, contact].map((item) => (
+                  {[...navigation, LINKEDIN, contact].map((item) => (
                     <Disclosure.Button
                       key={item.href}
                       as={Link}

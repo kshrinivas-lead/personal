@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { GROUNDED_PUBLISHED, SITE_URL } from "@/config";
 import { CASES, casePath } from "@/content/cases";
+import { ANGLES, anglePath } from "@/content/angles";
 import {
   BASE_PATH as FACTORY_CHAINS,
   CHAPTERS as FACTORY_CHAPTERS,
@@ -27,13 +28,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const routes = [
     { path: "", priority: 1, changeFrequency: "monthly" as const },
     { path: "/point-of-view", priority: 0.7, changeFrequency: "monthly" as const },
-    { path: "/writing", priority: 0.7, changeFrequency: "monthly" as const },
     {
       path: "/writing/inside-the-machine",
       priority: 0.7,
       changeFrequency: "yearly" as const,
     },
     { path: "/work", priority: 0.8, changeFrequency: "monthly" as const },
+    ...ANGLES.map((a) => ({
+      path: anglePath(a.slug),
+      priority: 0.8,
+      changeFrequency: "monthly" as const,
+    })),
     {
       path: "/work/field-notes/factory-process-map",
       priority: 0.6,

@@ -1,14 +1,17 @@
 import { PageTitle } from "@/components/PageTitle";
 import type { Metadata } from "next";
+import Link from "next/link";
 import { pageMetadata } from "@/lib/metadata";
 import { RowLink, RowList } from "@/components/RowLink";
-import { GROUNDED_PUBLISHED } from "@/config";
+import { ANGLES, anglePath } from "@/content/angles";
 
+/* Everything on the site, grouped by the question it answers rather than
+   by what kind of thing it is. /writing redirects here. */
 export const metadata: Metadata = pageMetadata({
   path: "/work",
-  title: "Work: AI Readiness Framework, Toolkit and Field Notes",
+  title: "The Work: What Must an Organisation Become When AI Can Do the Work?",
   description:
-    "Grounded, an open AI investment readiness framework with a free toolkit, and field notes on how industries such as Indian auto manufacturing actually run.",
+    "Four angles on one question: getting ready for AI, governing what it does, reorganising the work, and preparing the leaders who will run it. Frameworks, essays, cases and field notes.",
   type: "website",
 });
 
@@ -16,46 +19,47 @@ export default function Work() {
   return (
     <div className="mx-auto max-w-5xl *:max-w-3xl px-5 sm:px-8">
       <header className="pt-16 pb-12 sm:pt-24 sm:pb-16">
-        <p className="u-eyebrow">Work</p>
-        <PageTitle title="What I build," accent="and what I learn while building it." />
+        <p className="u-eyebrow">The work</p>
+        <PageTitle title="What must an organisation become" accent="when AI can do the work?" />
+        <p className="u-lead u-measure mt-7">
+          One question, looked at from four sides. Each has a hard question of
+          its own, and each has something built to test the answer: a
+          framework, an essay with its strongest objection, a case or a working
+          reference.
+        </p>
       </header>
 
-      <section className="border-t border-rule py-10 sm:py-12 dark:border-rule-dk">
-        <p className="u-eyebrow">Grounded</p>
-        <p className="u-measure mt-3 text-ink-body dark:text-ink-body-dk">
-          An open diagnostic for testing whether an organisation is ready for
-          the AI investment in front of it.
-        </p>
-        {GROUNDED_PUBLISHED ? (
-          <RowList className="mt-6">
-            <RowLink href="/grounded" kind="Concept note" title="Grounded — the framework" />
-            <RowLink href="/grounded/toolkit" kind="Practice toolkit" title="The toolkit" />
-          </RowList>
-        ) : (
-          <p className="u-sans mt-6 text-sm text-ink-muted dark:text-ink-muted-dk">
-            Coming soon.
+      {ANGLES.map((a, i) => (
+        <section key={a.slug} className="border-t border-rule py-10 sm:py-12 dark:border-rule-dk">
+          <p className="u-eyebrow">
+            {String(i + 1).padStart(2, "0")} · {a.name}
           </p>
-        )}
-      </section>
+          <h2 className="mt-2 text-2xl font-semibold leading-snug">
+            <Link href={anglePath(a.slug)} className="hover:underline hover:decoration-rule-strong hover:underline-offset-4">
+              {a.question}
+            </Link>
+          </h2>
+          <p className="u-measure mt-3 text-ink-body dark:text-ink-body-dk">{a.blurb}</p>
+          <RowList className="mt-6">
+            {a.pieces.map((p) => (
+              <RowLink key={p.href} href={p.href} kind={p.kind} title={p.title} note={p.note} />
+            ))}
+          </RowList>
+          <Link href={anglePath(a.slug)} className="u-link u-sans mt-4 inline-block text-sm font-semibold">
+            More on {a.name.toLowerCase()} &rarr;
+          </Link>
+        </section>
+      ))}
 
       <section className="border-t border-rule py-10 sm:py-12 dark:border-rule-dk">
-        <p className="u-eyebrow">Field Notes</p>
+        <p className="u-eyebrow">Underneath all four</p>
         <p className="u-measure mt-3 text-ink-body dark:text-ink-body-dk">
-          Working notes from understanding how a domain actually runs. Reference
-          material, not argument.
+          Four views on AI in organisations, each paired with the strongest
+          objection I know.
         </p>
-        <RowList className="mt-6">
-          <RowLink
-            href="/work/field-notes/factory-process-map"
-            kind="Interactive map · Indian auto plants"
-            title="How a factory runs, on one page"
-          />
-          <RowLink
-            href="/work/field-notes/factory-chains"
-            kind="Working reference · 15 chapters and a PDF"
-            title="The Factory as a System of Chains"
-          />
-        </RowList>
+        <Link href="/point-of-view" className="u-link u-sans mt-4 inline-block text-sm font-semibold">
+          Read the point of view &rarr;
+        </Link>
       </section>
     </div>
   );

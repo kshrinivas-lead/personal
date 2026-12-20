@@ -45,9 +45,11 @@ export const PERSON = {
     },
   },
   description:
-    "Twenty-six years in enterprise technology, spent on one question: when AI starts taking real actions inside a business, who decided it was allowed to?",
+    "Twenty-six years in enterprise technology, asking one question: what must an organisation become when AI can do the work? Readiness, governance, organisation design and leadership.",
   knowsAbout: [
     "Enterprise AI",
+    "AI transformation",
+    "Leadership education",
     "AI governance",
     "Digital transformation",
     "AI investment readiness",

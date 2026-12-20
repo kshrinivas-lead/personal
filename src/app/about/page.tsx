@@ -7,9 +7,9 @@ import { VisionDiagram } from "@/components/VisionDiagram";
 
 export const metadata: Metadata = pageMetadata({
   path: "/about",
-  title: "About Shrinivas Kulkarni — Enterprise AI and AI Governance",
+  title: "About Shrinivas Kulkarni — Enterprise AI, Organisations and Leadership",
   description:
-    "Shrinivas Kulkarni: twenty-six years in enterprise technology, Business Head for AI, visiting faculty at Symbiosis, Stanford LEAD. Working on AI governance and transformation.",
+    "Shrinivas Kulkarni: twenty-six years in enterprise technology, Business Head for AI, visiting faculty at Symbiosis, Stanford LEAD. Working on what an organisation must become when AI can do the work.",
   type: "website",
 });
 
@@ -27,8 +27,8 @@ const TRAJECTORY = [
     body: "Business Head, AI. Close enough to the capital decisions to watch which AI investments work and which quietly do not — and to notice that the difference was almost never the model.",
   },
   {
-    period: "The governance question",
-    body: "Where the work is now. When a system takes a real action inside a business, what was it permitted to do before it acted, and who decided? That question is why I built Grounded, and it is what I teach.",
+    period: "The organisation question",
+    body: "Where the work is now. AI can increasingly do the work; the harder question is what the organisation must become around it. Whether it is ready to start, who decides once AI acts, how the work should be organised and who will lead it. Governance is one strand of that. The question is why I built Grounded, and it is what I teach.",
   },
 ];
 
@@ -106,7 +106,13 @@ export default function About() {
       <section className="border-t border-rule py-12 sm:py-16 dark:border-rule-dk">
         <h2 className="text-xl font-semibold">Also</h2>
         <ul className="u-measure mt-4 space-y-2 text-ink-body dark:text-ink-body-dk">
-          <li>Visiting faculty at Symbiosis University.</li>
+          <li>
+            Visiting faculty at Symbiosis University.{" "}
+            <Link href="/contact#teaching" className="u-link">
+              Invite me to teach or speak
+            </Link>
+            .
+          </li>
           <li>Stanford LEAD. MBA (Strategy).</li>
           <li>
             Author of{" "}

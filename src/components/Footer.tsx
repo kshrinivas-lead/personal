@@ -1,9 +1,9 @@
 import Link from "next/link";
 import { CONTACT_EMAIL } from "@/config";
-import { CONTACT_LINK, NAVIGATION, externalProps } from "./navigation";
+import { CONTACT_LINK, LINKEDIN, NAVIGATION, externalProps } from "./navigation";
 
-/* Same menu as the header, in the same order. */
-const links = [...NAVIGATION, CONTACT_LINK];
+/* Same menu as the header, in the same order, plus LinkedIn. */
+const links = [...NAVIGATION, LINKEDIN, CONTACT_LINK];
 
 export function Footer() {
   return (

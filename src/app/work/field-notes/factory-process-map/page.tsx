@@ -23,8 +23,8 @@ export default function FactoryProcessMap() {
           A first step in understanding the domain before automating it.
         </p>
         <p className="u-sans mt-4 text-sm">
-          <Link href="/work" className="u-link">
-            &larr; Work
+          <Link href="/work/reorganising" className="u-link">
+            &larr; Reorganising
           </Link>
           <span className="mx-3 text-ink-muted dark:text-ink-muted-dk">·</span>
           <a href={MAP_SRC} className="u-link">

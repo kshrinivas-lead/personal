@@ -4,9 +4,9 @@ import { SITE_NAME } from "@/config";
 export const DEFAULT_OG_IMAGE = "/og/og-default.png";
 
 export const SITE_TITLE =
-  "Shrinivas Kulkarni — AI Governance and Enterprise AI Transformation";
+  "Shrinivas Kulkarni — What Must an Organisation Become When AI Can Do the Work?";
 export const SITE_DESCRIPTION =
-  "Twenty-six years in enterprise technology, spent on one question: when AI starts taking real actions inside a business, who decided it was allowed to?";
+  "Twenty-six years in enterprise technology, asking one question: what must an organisation become when AI can do the work? Readiness, governance, organisation design and leadership, each tested with something built.";
 
 /**
  * Per-page metadata, including the social-sharing tags.
