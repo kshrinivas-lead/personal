@@ -34,7 +34,7 @@ export const PERSON = {
   affiliation: {
     "@type": "EducationalOrganization",
     name: "Symbiosis",
-    description: "Former visiting faculty",
+    description: "Visiting faculty",
   },
   hasCredential: {
     "@type": "EducationalOccupationalCredential",
