@@ -169,15 +169,15 @@ export default function DecisionIntelligence() {
 
         <LoopDiagram />
 
-        <div className="mt-8 divide-y divide-rule border-y border-rule dark:divide-rule-dk dark:border-rule-dk">
+        <div className="mt-8 u-measure divide-y divide-rule border-y border-rule dark:divide-rule-dk dark:border-rule-dk">
           {PROPERTIES.map((p) => (
             <div key={p.n} className="grid grid-cols-[3.5rem_1fr] gap-x-4 py-6">
               <p className="u-sans pt-0.5 text-sm text-ink-faint dark:text-ink-muted-dk">
                 {p.n}
               </p>
               <div>
-                <h3 className="text-lg font-semibold">{p.name}</h3>
-                <p className="mt-2 text-[0.95rem] text-ink-body dark:text-ink-body-dk">
+                <h3 className="text-xl font-semibold">{p.name}</h3>
+                <p className="mt-2 text-ink-body dark:text-ink-body-dk">
                   {p.body}
                 </p>
               </div>
@@ -268,7 +268,7 @@ export default function DecisionIntelligence() {
           </p>
         </div>
 
-        <div className="mt-6 divide-y divide-rule border-y border-rule dark:divide-rule-dk dark:border-rule-dk">
+        <div className="mt-6 u-measure divide-y divide-rule border-y border-rule dark:divide-rule-dk dark:border-rule-dk">
           {CHECKLIST.map((c) => (
             <div key={c.lead} className="flex gap-4 py-4">
               <span
@@ -277,7 +277,7 @@ export default function DecisionIntelligence() {
               >
                 &rarr;
               </span>
-              <p className="text-[0.95rem] text-ink-body dark:text-ink-body-dk">
+              <p className="text-ink-body dark:text-ink-body-dk">
                 <strong className="font-semibold text-ink dark:text-ink-dk">
                   {c.lead}
                 </strong>{" "}

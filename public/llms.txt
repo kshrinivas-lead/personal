@@ -6,6 +6,7 @@ Key ideas, in brief:
 - Governing what an AI system says is not the same as governing what it does. AI agents that take actions need an operational authority layer: one place that records who authorised an action, within what limits, and enforces it.
 - Most AI investments fail because the organisational foundation was never tested before the money was committed, not because the technology is weak. Grounded is an open framework for that test.
 - The bottleneck for AI in most organisations is the organisation, not the model.
+- Management education still trains managers to operate systems that AI now runs. What is left to teach is how to see those systems, judge where decisions and power sit inside them, and design better ones.
 
 ## Point of view
 - [Point of view](https://shrini.tuvisminds.com/point-of-view/): four views on AI in organisations, each with the strongest objection to it.
@@ -47,6 +48,7 @@ Key ideas, in brief:
 
 ## Preparing leaders: who will lead it?
 - [Preparing leaders](https://shrini.tuvisminds.com/work/leaders/)
+- [We train managers to operate systems AI will soon run](https://shrini.tuvisminds.com/management-education/): why management education should teach managers to see, judge and design the systems AI will soon run, and a nine-level Systems Thinking curriculum for MBA students. The classroom experiments behind it were tested at SICSR, Symbiosis International University, Pune; the curriculum is in development.
 - [Inside the Machine](https://shrini.tuvisminds.com/writing/inside-the-machine/): a free, plain-language handbook for business leaders on how neural networks and language models work, and on mechanistic interpretability.
 - [Cases: leadership and board decisions](https://shrini.tuvisminds.com/cases/): real decisions, written neutrally first, then argued, with discussion questions for classes.
 - [A CEO Owns P&L and Culture](https://shrini.tuvisminds.com/cases/flipkart-ceo-owns-pnl-and-culture/): Kalyan Krishnamurthy's exit from Flipkart and accountability for causes that seem external.

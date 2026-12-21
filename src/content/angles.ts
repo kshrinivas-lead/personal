@@ -1,5 +1,6 @@
 import { GROUNDED_PUBLISHED } from "@/config";
 import { CASES, casePath } from "@/content/cases";
+import { TEACHING_ARTICLE } from "@/content/teaching";
 
 /*
  * The four angles on one question: what must an organisation become when AI
@@ -124,8 +125,13 @@ export const ANGLES: Angle[] = [
     intro:
       "An organisation that changes how it works needs leaders who can judge what AI can and cannot do, and who will own the result. I teach as visiting faculty at Symbiosis, and most of what I think is tested first in a classroom, by people with no reason to be polite about it.",
     idea: "04",
-    placeholder: "A fuller teaching section, including curriculum material, is on its way.",
     pieces: [
+      {
+        kind: "Article · Teaching and curriculum",
+        title: TEACHING_ARTICLE.title,
+        href: TEACHING_ARTICLE.path,
+        note: TEACHING_ARTICLE.summary,
+      },
       {
         kind: "Handbook · AI, explained for business",
         title: "Inside the Machine: how neural networks think",

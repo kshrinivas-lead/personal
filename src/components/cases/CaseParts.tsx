@@ -394,13 +394,13 @@ export function Timeline({
 
 export function NumberedList({ items }: { items: ReactNode[] }) {
   return (
-    <ol className="mt-6 divide-y divide-rule border-y border-rule dark:divide-rule-dk dark:border-rule-dk">
+    <ol className="mt-6 u-measure divide-y divide-rule border-y border-rule dark:divide-rule-dk dark:border-rule-dk">
       {items.map((it, i) => (
         <li key={i} className="grid grid-cols-[2.5rem_1fr] gap-x-3 py-4">
           <span className="u-sans pt-0.5 text-sm text-ink-faint dark:text-ink-muted-dk">
             {String(i + 1).padStart(2, "0")}
           </span>
-          <div className="text-[0.98rem] text-ink-body dark:text-ink-body-dk">{it}</div>
+          <div className="text-ink-body dark:text-ink-body-dk">{it}</div>
         </li>
       ))}
     </ol>
@@ -409,9 +409,9 @@ export function NumberedList({ items }: { items: ReactNode[] }) {
 
 export function QuestionList({ items }: { items: ReactNode[] }) {
   return (
-    <ul className="mt-5 space-y-3">
+    <ul className="mt-5 u-measure space-y-3">
       {items.map((it, i) => (
-        <li key={i} className="flex gap-3 text-[0.98rem] text-ink-body dark:text-ink-body-dk">
+        <li key={i} className="flex gap-3 text-ink-body dark:text-ink-body-dk">
           <span aria-hidden="true" className="u-sans pt-0.5 text-sm text-ink-faint dark:text-ink-muted-dk">
             ?
           </span>

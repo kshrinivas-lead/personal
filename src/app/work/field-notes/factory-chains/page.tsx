@@ -94,7 +94,7 @@ export default function FactoryChainsHub() {
           ]}
         />
         <p className="u-eyebrow mt-8">Field Notes · Working reference · {PDF.edition}</p>
-        <PageTitle className="mt-4" title="The Factory" accent="as a System of Chains." />
+        <PageTitle wide className="mt-4" title="The Factory" accent="as a System of Chains." />
         <p className="u-lead mt-7">
           How the processes of an Indian automotive and auto-component plant work today, and how each one
           hands over to the next.

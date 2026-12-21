@@ -5,6 +5,7 @@ import { ANGLES, CORE_QUESTION } from "@/content/angles";
 import { IDEAS } from "@/content/point-of-view";
 import { JsonLd, personJsonLd } from "@/components/JsonLd";
 import { AngleCard, AudienceCTAs, IdeaCard } from "@/components/AngleParts";
+import { TEACHING_ARTICLE } from "@/content/teaching";
 
 /* The home page names its own address; the layout deliberately does not
    (see layout.tsx). */
@@ -71,8 +72,11 @@ export default function Home() {
             <div>
               <p className="font-semibold text-ink dark:text-ink-dk">Shrinivas Kulkarni</p>
               <p className="mt-1 text-sm leading-relaxed text-ink-muted dark:text-ink-muted-dk">
-                Twenty-six years in enterprise technology. Business Head, AI.
-                Visiting faculty, Symbiosis. Stanford LEAD. MBA (Strategy).
+                Twenty-six years in enterprise technology. Business Head, AI.{" "}
+                <Link href={TEACHING_ARTICLE.path} className="u-link text-ink-muted dark:text-ink-muted-dk">
+                  Former visiting faculty, Symbiosis
+                </Link>
+                . Stanford LEAD. MBA (Strategy).
               </p>
             </div>
           </aside>

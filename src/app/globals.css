@@ -124,6 +124,16 @@
   .dark .dg-sb { fill: var(--color-ink-body-dk); }
   .dark .dg-nt { fill: #e08a84; } .dark .dg-nt.warn { fill: #d4b25a; }
   .dark .dg-ah { fill: var(--color-ink-muted-dk); } .dark .dg-ah.bad { fill: #e08a84; } .dark .dg-ah.ok { fill: #7fbf9a; }
+  .dark .dg-ah.warn { fill: #d4b25a; } .dg-ah.warn { fill: var(--color-partial); }
+  /* Teaching article (TeachingDiagrams.tsx): a frame that bounds what is
+     shown, large figures inside it, and what lies outside it, faded. Each
+     diagram has a phone layout (.dg-narrow) that does not scroll sideways. */
+  .dg-svg.dg-narrow { min-width: 0; max-width: 26rem; }
+  .dg-frame { fill: none; stroke: var(--color-ink); stroke-width: 1.6; }
+  .dark .dg-frame { stroke: var(--color-ink-dk); }
+  .dg-big { font-family: var(--font-serif); font-size: 22px; font-weight: 600; fill: var(--color-ink); }
+  .dark .dg-big { fill: var(--color-ink-dk); }
+  .dg-fade { opacity: 0.6; }
 
   /* Structure — labels, nav, captions, eyebrows. Never argument. */
   .u-sans {

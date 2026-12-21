@@ -52,7 +52,7 @@ function Prose({ children, className = "mt-5" }: { children: React.ReactNode; cl
 
 function List({ items }: { items: React.ReactNode[] }) {
   return (
-    <ul className="mt-3 divide-y divide-rule border-y border-rule dark:divide-rule-dk dark:border-rule-dk">
+    <ul className="mt-3 u-measure divide-y divide-rule border-y border-rule dark:divide-rule-dk dark:border-rule-dk">
       {items.map((t, i) => (
         <li key={i} className="flex gap-4 py-3">
           <span
@@ -61,7 +61,7 @@ function List({ items }: { items: React.ReactNode[] }) {
           >
             &rarr;
           </span>
-          <span className="text-[0.95rem] text-ink-body dark:text-ink-body-dk">{t}</span>
+          <span className="text-ink-body dark:text-ink-body-dk">{t}</span>
         </li>
       ))}
     </ul>
@@ -74,7 +74,7 @@ function Sub({ children }: { children: React.ReactNode }) {
 
 function Output({ children }: { children: React.ReactNode }) {
   return (
-    <p className="u-measure mt-8 border-l-2 border-rule-strong pl-5 text-[0.95rem] text-ink-body dark:border-rule-dk dark:text-ink-body-dk">
+    <p className="u-measure mt-8 border-l-2 border-rule-strong pl-5 text-ink-body dark:border-rule-dk dark:text-ink-body-dk">
       <strong className="font-semibold text-ink dark:text-ink-dk">Output:</strong>{" "}
       {children}
     </p>
@@ -496,7 +496,7 @@ export default function StructuralTension() {
         <List items={WARNING_SIGNS} />
 
         <Sub>Quick checklist</Sub>
-        <ul className="mt-3 divide-y divide-rule border-y border-rule dark:divide-rule-dk dark:border-rule-dk">
+        <ul className="mt-3 u-measure divide-y divide-rule border-y border-rule dark:divide-rule-dk dark:border-rule-dk">
           {CHECKLIST.map((t) => (
             <li key={t} className="flex gap-4 py-3">
               <span
@@ -505,7 +505,7 @@ export default function StructuralTension() {
               >
                 &#9744;
               </span>
-              <span className="text-[0.95rem] text-ink-body dark:text-ink-body-dk">{t}</span>
+              <span className="text-ink-body dark:text-ink-body-dk">{t}</span>
             </li>
           ))}
         </ul>

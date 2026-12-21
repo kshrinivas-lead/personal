@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/metadata";
 import { JsonLd, articleJsonLd } from "@/components/JsonLd";
 import Link from "next/link";
+import { Fragment } from "react";
 import {
   FunctionTree,
   QualityAcross,
@@ -239,7 +240,7 @@ function Bullets({
   items: { lead: string; body: string }[];
 }) {
   return (
-    <div className="mt-4 divide-y divide-rule border-y border-rule dark:divide-rule-dk dark:border-rule-dk">
+    <div className="mt-4 u-measure divide-y divide-rule border-y border-rule dark:divide-rule-dk dark:border-rule-dk">
       {items.map((b) => (
         <div key={b.lead} className="flex gap-4 py-4">
           <span
@@ -248,7 +249,7 @@ function Bullets({
           >
             &rarr;
           </span>
-          <p className="text-[0.95rem] text-ink-body dark:text-ink-body-dk">
+          <p className="text-ink-body dark:text-ink-body-dk">
             <strong className="font-semibold text-ink dark:text-ink-dk">
               {b.lead}
             </strong>{" "}
@@ -299,15 +300,15 @@ export default function OrgDesign() {
           <p>But three things have quietly gone wrong.</p>
         </div>
 
-        <div className="mt-8 divide-y divide-rule border-y border-rule dark:divide-rule-dk dark:border-rule-dk">
+        <div className="mt-8 u-measure divide-y divide-rule border-y border-rule dark:divide-rule-dk dark:border-rule-dk">
           {PROBLEMS.map((p) => (
             <div key={p.n} className="grid grid-cols-[3.5rem_1fr] gap-x-4 py-6">
-              <p className="u-sans pt-0.5 text-sm text-ink-faint dark:text-ink-muted-dk">
+              <p className="u-sans pt-1 text-sm text-ink-faint dark:text-ink-muted-dk">
                 {p.n}
               </p>
               <div>
-                <h3 className="text-lg font-semibold">{p.name}</h3>
-                <div className="mt-2 space-y-3 text-[0.95rem] text-ink-body dark:text-ink-body-dk">
+                <h3 className="text-xl font-semibold">{p.name}</h3>
+                <div className="mt-2 space-y-3 text-ink-body dark:text-ink-body-dk">
                   {p.body.map((t) => (
                     <p key={t}>{t}</p>
                   ))}
@@ -334,24 +335,31 @@ export default function OrgDesign() {
           <p>In practice, this comes down to four shifts.</p>
         </div>
 
-        <div className="mt-8 divide-y divide-rule border-y border-rule dark:divide-rule-dk dark:border-rule-dk">
+        {/* Rows on the reading width; the diagram keeps the full column. */}
+        <div className="mt-8">
           {SHIFTS.map((s) => (
-            <div key={s.n} className="grid grid-cols-[3.5rem_1fr] gap-x-4 py-6">
-              <p className="u-sans pt-0.5 text-sm text-ink-faint dark:text-ink-muted-dk">
-                {s.n}
-              </p>
-              <div>
-                <h3 className="text-lg font-semibold">{s.name}</h3>
-                <div className="mt-2 space-y-3 text-[0.95rem] text-ink-body dark:text-ink-body-dk">
-                  {s.body.map((t) => (
-                    <p key={t}>{t}</p>
-                  ))}
-                  {s.bullets && <Bullets items={s.bullets} />}
-                  {s.after && <p className="pt-2">{s.after}</p>}
+            <Fragment key={s.n}>
+              <div className="u-measure grid grid-cols-[3.5rem_1fr] gap-x-4 border-t border-rule py-6 dark:border-rule-dk">
+                <p className="u-sans pt-1 text-sm text-ink-faint dark:text-ink-muted-dk">
+                  {s.n}
+                </p>
+                <div>
+                  <h3 className="text-xl font-semibold">{s.name}</h3>
+                  <div className="mt-2 space-y-3 text-ink-body dark:text-ink-body-dk">
+                    {s.body.map((t) => (
+                      <p key={t}>{t}</p>
+                    ))}
+                    {s.bullets && <Bullets items={s.bullets} />}
+                    {s.after && <p className="pt-2">{s.after}</p>}
+                  </div>
                 </div>
-                {s.diagram === "roles" && <RolesSplit />}
               </div>
-            </div>
+              {s.diagram === "roles" && (
+                <div className="mb-8">
+                  <RolesSplit />
+                </div>
+              )}
+            </Fragment>
           ))}
         </div>
       </section>
@@ -419,11 +427,11 @@ export default function OrgDesign() {
       <section className="border-t border-rule py-12 sm:py-16 dark:border-rule-dk">
         <SectionHeading n="4" title="Where it gets hard" />
 
-        <div className="mt-6 divide-y divide-rule border-y border-rule dark:divide-rule-dk dark:border-rule-dk">
+        <div className="mt-6 u-measure divide-y divide-rule border-t border-rule dark:divide-rule-dk dark:border-rule-dk">
           {HARD.map((h) => (
             <div key={h.name} className="py-6">
-              <h3 className="text-lg font-semibold">{h.name}</h3>
-              <div className="mt-2 space-y-3 text-[0.95rem] text-ink-body dark:text-ink-body-dk">
+              <h3 className="text-xl font-semibold">{h.name}</h3>
+              <div className="mt-2 space-y-3 text-ink-body dark:text-ink-body-dk">
                 {h.body.map((t) => (
                   <p key={t}>{t}</p>
                 ))}
@@ -446,11 +454,11 @@ export default function OrgDesign() {
           </p>
         </div>
 
-        <div className="mt-8 divide-y divide-rule border-y border-rule dark:divide-rule-dk dark:border-rule-dk">
+        <div className="mt-8 u-measure divide-y divide-rule border-y border-rule dark:divide-rule-dk dark:border-rule-dk">
           {COSTS.map((c) => (
             <div key={c.name} className="py-6">
-              <h3 className="text-lg font-semibold">{c.name}</h3>
-              <div className="mt-2 space-y-3 text-[0.95rem] text-ink-body dark:text-ink-body-dk">
+              <h3 className="text-xl font-semibold">{c.name}</h3>
+              <div className="mt-2 space-y-3 text-ink-body dark:text-ink-body-dk">
                 {c.body.map((t) => (
                   <p key={t}>{t}</p>
                 ))}

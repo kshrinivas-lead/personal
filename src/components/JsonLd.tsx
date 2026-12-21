@@ -34,7 +34,7 @@ export const PERSON = {
   affiliation: {
     "@type": "EducationalOrganization",
     name: "Symbiosis",
-    description: "Visiting faculty",
+    description: "Former visiting faculty",
   },
   hasCredential: {
     "@type": "EducationalOccupationalCredential",
@@ -50,6 +50,8 @@ export const PERSON = {
     "Enterprise AI",
     "AI transformation",
     "Leadership education",
+    "Management education",
+    "Systems thinking",
     "AI governance",
     "Digital transformation",
     "AI investment readiness",

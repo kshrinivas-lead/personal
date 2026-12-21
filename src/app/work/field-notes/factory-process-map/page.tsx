@@ -18,7 +18,7 @@ export default function FactoryProcessMap() {
     <div className="mx-auto max-w-6xl px-5 sm:px-8">
       <header className="pt-16 pb-8 sm:pt-24 sm:pb-10">
         <p className="u-eyebrow">Field Notes</p>
-        <PageTitle title="How a factory runs," accent="on one page." />
+        <PageTitle wide title="How a factory runs," accent="on one page." />
         <p className="u-lead mt-7">
           A first step in understanding the domain before automating it.
         </p>

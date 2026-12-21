@@ -64,6 +64,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly" as const,
     },
     { path: "/org-design", priority: 0.7, changeFrequency: "monthly" as const },
+    { path: "/management-education", priority: 0.7, changeFrequency: "monthly" as const },
     {
       path: "/structural-tension",
       priority: 0.7,

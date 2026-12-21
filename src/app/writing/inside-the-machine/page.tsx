@@ -244,7 +244,7 @@ export default function InsideTheMachine() {
 
       <Section>
         <SectionHeading n="4" title="Five ideas to take away" />
-        <ol className="mt-6 divide-y divide-rule border-y border-rule dark:divide-rule-dk dark:border-rule-dk">
+        <ol className="mt-6 u-measure divide-y divide-rule border-y border-rule dark:divide-rule-dk dark:border-rule-dk">
           {IDEAS.map(([lead, rest], i) => (
             <li key={lead} className="flex gap-5 py-5">
               <span
@@ -253,7 +253,7 @@ export default function InsideTheMachine() {
               >
                 {i + 1}
               </span>
-              <p className="text-[0.95rem] text-ink-body dark:text-ink-body-dk">
+              <p className="text-ink-body dark:text-ink-body-dk">
                 <strong className={STRONG}>{lead}</strong> {rest}
               </p>
             </li>
@@ -288,7 +288,7 @@ A reader looking for "dog" uses dials [+1, +1]
 
       <Section>
         <SectionHeading n="5" title="What it means for your organisation" />
-        <ul className="mt-6 divide-y divide-rule border-y border-rule dark:divide-rule-dk dark:border-rule-dk">
+        <ul className="mt-6 u-measure divide-y divide-rule border-y border-rule dark:divide-rule-dk dark:border-rule-dk">
           {IMPLICATIONS.map((t, i) => (
             <li key={i} className="flex gap-4 py-3">
               <span
@@ -297,7 +297,7 @@ A reader looking for "dog" uses dials [+1, +1]
               >
                 &rarr;
               </span>
-              <span className="text-[0.95rem] text-ink-body dark:text-ink-body-dk">{t}</span>
+              <span className="text-ink-body dark:text-ink-body-dk">{t}</span>
             </li>
           ))}
         </ul>
